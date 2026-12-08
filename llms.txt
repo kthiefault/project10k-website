@@ -1,0 +1,39 @@
+# Project10k
+
+> Project10k is a content studio that builds digital content that drives growth: content creation (short-form video, social campaigns, articles, newsletters, event coverage), SEO and AIEO (AI Engine Optimization, so brands are found on Google and cited by AI assistants such as ChatGPT, Gemini and Perplexity), and ongoing maintenance and growth.
+
+Every page on https://project10k.dev has a plain markdown copy at the same address with `.md` added (for example https://project10k.dev/services.html.md). The whole site in one file: https://project10k.dev/llms-full.txt
+
+## Services
+
+- **Create Content:** Strategy-led content built around your brand: short-form video, social campaigns, blog articles, event coverage, newsletters and reports.
+- **SEO & AIEO:** Search engine optimization and AI Engine Optimization so your brand is found on Google and cited by AI answer engines like ChatGPT, Gemini and Perplexity.
+- **Maintenance & Growth:** Ongoing publishing, performance tracking, content refreshes, conversion testing and quarterly strategy reviews.
+
+## Main pages
+
+- [Home](https://project10k.dev/index.html.md): Project10k builds digital content that drives growth: video, social and articles, optimized for SEO and AIEO so you get found on Google and cited by AI.
+- [Services](https://project10k.dev/services.html.md): Three services that work together: Create Content, SEO & AIEO (AI Engine Optimization), and Maintenance & Growth. See what is included in each.
+- [Portfolio](https://project10k.dev/portfolio.html.md): Demo websites and content packs by Project10k for a luxury condo tower, an advanced CPA firm and a wood-fired restaurant.
+- [About](https://project10k.dev/about.html.md): Project10k is a content studio. We create stories, videos and articles, then make sure search engines and AI assistants send people your way.
+- [Blog](https://project10k.dev/blog.html.md): Articles on content strategy, SEO, AIEO and AI search from the Project10k team.
+- [Contact](https://project10k.dev/contact.html.md): Tell Project10k about your project: content creation, SEO and AIEO, or ongoing growth. We reply with next steps.
+
+## Articles
+
+- [The Future of Web UX: Trends That Will Shape 2027](https://project10k.dev/future-of-web-ux-2027.html.md): Answer-first pages, design for AI agents, purposeful motion and speed as a design decision: the web UX trends that will shape 2027.
+- [What Is AIEO? How to Get Your Brand Cited by AI](https://project10k.dev/what-is-aieo.html.md): AIEO (AI Engine Optimization) makes your content easy for ChatGPT, Gemini, Perplexity and Google AI Overviews to find, trust and cite. Here is how it works.
+- [SEO vs. AIEO: Where to Invest Your Content Budget in 2027](https://project10k.dev/seo-vs-aieo-2027.html.md): Should you invest in SEO or AIEO in 2027? A practical framework for splitting your content budget based on how your customers search.
+- [How to Turn One Event Into a Month of Content](https://project10k.dev/turn-one-event-into-a-month-of-content.html.md): A step-by-step plan to turn a single event — a launch, open house, tour stop or tasting night — into a month of social posts, video, articles and email.
+- [Why Refreshing Old Content Beats Starting From Scratch](https://project10k.dev/refresh-old-content.html.md): Refreshing existing pages is often faster and more effective than publishing new ones. How to find the right pages and what a real content refresh includes.
+
+## Optional
+
+Portfolio demos for fictional brands (Halden Residences, Ashford & Vale CPA, Salt & Ember), made to show Project10k’s work.
+
+- [Halden Residences demo site](https://project10k.dev/halden.html.md): Demo website by Project10k for a fictional 42-storey waterfront condo tower: architectural render, residences, amenities and a register-interest form.
+- [Halden Residences content pack](https://project10k.dev/halden-content-pack.html.md): Example content pack for a condo launch: social posts, a reel storyboard, an SEO article plan, AIEO answers and an email newsletter.
+- [Ashford & Vale CPA demo site](https://project10k.dev/ashford-vale.html.md): Demo website by Project10k for a fictional advanced CPA firm: tax planning, outsourced CFO, entity structuring and a consultation form.
+- [Ashford & Vale CPA content pack](https://project10k.dev/ashford-vale-content-pack.html.md): Example content pack for a CPA firm: tax-tip social posts, a reel storyboard, an SEO article plan, AIEO answers and a year-end newsletter.
+- [Salt & Ember demo site](https://project10k.dev/salt-and-ember.html.md): Demo website by Project10k for a fictional wood-fired restaurant: menu with tabs, story, private dining and a reservation form.
+- [Salt & Ember content pack](https://project10k.dev/salt-and-ember-content-pack.html.md): Example content pack for a restaurant: social posts, a reel storyboard, a local SEO article plan, AIEO answers and a seasonal newsletter.

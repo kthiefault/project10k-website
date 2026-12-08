@@ -1,0 +1,28 @@
+# Project10k — search engines and AI crawlers are welcome to read every page.
+# AI-friendly guide: https://project10k.dev/llms.txt  ·  Full text: https://project10k.dev/llms-full.txt
+
+User-agent: *
+Allow: /
+
+User-agent: FirecrawlAgent
+User-agent: Firecrawl
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: GoogleOther
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: DuckAssistBot
+User-agent: meta-externalagent
+User-agent: CCBot
+User-agent: cohere-ai
+Allow: /
+
+Sitemap: https://project10k.dev/sitemap.xml
