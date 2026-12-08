@@ -8,6 +8,8 @@ Some of your best future content is already on your site. Refreshing pages that 
 
 By the Project10k team · December 8, 2026
 
+![Illustration of old faded pages turning into fresh bright pages under a sweep of lime-green light](https://project10k.dev/images/refresh-old-content.jpg)
+
 ## Why refreshes work
 
 An existing page already has history: it is indexed, it may have links pointing to it and it may once have ranked well. When its facts go stale, it loses trust with readers and with the systems that decide what to show. Updating it builds on everything it has already earned, instead of starting at zero.

@@ -98,13 +98,13 @@ Michael Johnson Marketing Manager at GlobalTech Solutions.
 
 ## Project10k Blogs
 
-Blog cover
+![Illustration of a laptop and phone showing clean interface layouts in violet and blue light](https://project10k.dev/images/future-of-web-ux-2027.jpg)
 
 APP DESIGN JUL 2026
 
 ### The Future of Web UX: Trends That Will Shape 2027
 
-Blog cover
+![Illustration of a glowing chat bubble connected by beams of light to floating web page cards](https://project10k.dev/images/what-is-aieo.jpg)
 
 AIEO DEC 2026
 
@@ -281,7 +281,7 @@ BLOG
 
 Ideas on content, search and AI visibility — and what we are learning along the way.
 
-Featured cover
+![Illustration of a laptop and phone showing clean interface layouts in violet and blue light](https://project10k.dev/images/future-of-web-ux-2027.jpg)
 
 FEATURED APP DESIGN · JUL 2026
 
@@ -289,17 +289,25 @@ FEATURED APP DESIGN · JUL 2026
 
 READ ARTICLE
 
+![Illustration of a glowing chat bubble connected by beams of light to floating web page cards](https://project10k.dev/images/what-is-aieo.jpg)
+
 AIEO DEC 2026
 
 ### What Is AIEO? How to Get Your Brand Cited by AI
+
+![Illustration of a magnifying glass over search results facing a glowing orb of light](https://project10k.dev/images/seo-vs-aieo-2027.jpg)
 
 SEO DEC 2026
 
 ### SEO vs. AIEO: Where to Invest Your Content Budget in 2027
 
+![Illustration of a phone filming a lively event under string lights in pink and orange](https://project10k.dev/images/turn-one-event-into-a-month-of-content.jpg)
+
 CONTENT DEC 2026
 
 ### How to Turn One Event Into a Month of Content
+
+![Illustration of old faded pages turning into fresh bright pages under a sweep of lime-green light](https://project10k.dev/images/refresh-old-content.jpg)
 
 GROWTH DEC 2026
 
@@ -342,6 +350,8 @@ APP DESIGN JUL 2026 7 min read
 The websites that win in 2027 will be the ones that answer questions fastest — for people, and for the AI tools reading on their behalf. Here are the shifts we are designing for.
 
 By the Project10k team · July 15, 2026
+
+![Illustration of a laptop and phone showing clean interface layouts in violet and blue light](https://project10k.dev/images/future-of-web-ux-2027.jpg)
 
 ## Designing for two audiences: people and AI agents
 
@@ -416,6 +426,8 @@ AIEO DEC 2026 8 min read
 AIEO — AI Engine Optimization — is the practice of making your content easy for AI assistants to find, trust and quote. When someone asks ChatGPT, Gemini, Perplexity or Google’s AI Overviews for a recommendation, AIEO is how your brand ends up in the answer.
 
 By the Project10k team · December 8, 2026
+
+![Illustration of a glowing chat bubble connected by beams of light to floating web page cards](https://project10k.dev/images/what-is-aieo.jpg)
 
 ## AIEO in one sentence
 
@@ -495,6 +507,8 @@ You do not have to choose between SEO and AIEO. But how you split your budget sh
 
 By the Project10k team · December 8, 2026
 
+![Illustration of a magnifying glass over search results facing a glowing orb of light](https://project10k.dev/images/seo-vs-aieo-2027.jpg)
+
 ## The short answer
 
 Most of the work overlaps. A fast, well-structured site full of specific, helpful content serves Google’s classic results and AI answers alike. The real decision is where to put the extra effort: winning clicks from search results, or winning mentions inside AI answers.
@@ -564,6 +578,8 @@ An event — a launch, a tour stop, a tasting night, an open house — is the ri
 
 By the Project10k team · December 8, 2026
 
+![Illustration of a phone filming a lively event under string lights in pink and orange](https://project10k.dev/images/turn-one-event-into-a-month-of-content.jpg)
+
 ## Plan before the day
 
 The difference between a handful of blurry photos and a month of content is a one-page plan. Decide your two or three key messages, write a shot list, agree who is capturing what, prepare a few interview questions and get permission from anyone you plan to feature.
@@ -632,6 +648,8 @@ GROWTH DEC 2026 6 min read
 Some of your best future content is already on your site. Refreshing pages that once performed is often faster and cheaper than publishing new ones — and it tells search engines and AI tools that your information is current.
 
 By the Project10k team · December 8, 2026
+
+![Illustration of old faded pages turning into fresh bright pages under a sweep of lime-green light](https://project10k.dev/images/refresh-old-content.jpg)
 
 ## Why refreshes work
 

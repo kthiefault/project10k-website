@@ -8,6 +8,8 @@ AIEO — AI Engine Optimization — is the practice of making your content easy 
 
 By the Project10k team · December 8, 2026
 
+![Illustration of a glowing chat bubble connected by beams of light to floating web page cards](https://project10k.dev/images/what-is-aieo.jpg)
+
 ## AIEO in one sentence
 
 SEO earns you a place in the list of links; AIEO earns you a mention inside the answer. The foundations are the same — useful content on a fast, well-built site — but the finish line is different.

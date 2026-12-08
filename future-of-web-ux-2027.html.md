@@ -8,6 +8,8 @@ The websites that win in 2027 will be the ones that answer questions fastest —
 
 By the Project10k team · July 15, 2026
 
+![Illustration of a laptop and phone showing clean interface layouts in violet and blue light](https://project10k.dev/images/future-of-web-ux-2027.jpg)
+
 ## Designing for two audiences: people and AI agents
 
 More and more visits now start somewhere else: an AI assistant summarizes a few sources, and only then does someone click through. Those assistants read your site the way a very fast, very literal visitor would. They look for clear headings, plain text and facts they can quote.

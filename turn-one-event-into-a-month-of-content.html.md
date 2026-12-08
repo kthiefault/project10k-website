@@ -8,6 +8,8 @@ An event — a launch, a tour stop, a tasting night, an open house — is the ri
 
 By the Project10k team · December 8, 2026
 
+![Illustration of a phone filming a lively event under string lights in pink and orange](https://project10k.dev/images/turn-one-event-into-a-month-of-content.jpg)
+
 ## Plan before the day
 
 The difference between a handful of blurry photos and a month of content is a one-page plan. Decide your two or three key messages, write a shot list, agree who is capturing what, prepare a few interview questions and get permission from anyone you plan to feature.

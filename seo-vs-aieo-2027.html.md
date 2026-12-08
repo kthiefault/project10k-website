@@ -8,6 +8,8 @@ You do not have to choose between SEO and AIEO. But how you split your budget sh
 
 By the Project10k team · December 8, 2026
 
+![Illustration of a magnifying glass over search results facing a glowing orb of light](https://project10k.dev/images/seo-vs-aieo-2027.jpg)
+
 ## The short answer
 
 Most of the work overlaps. A fast, well-structured site full of specific, helpful content serves Google’s classic results and AI answers alike. The real decision is where to put the extra effort: winning clicks from search results, or winning mentions inside AI answers.

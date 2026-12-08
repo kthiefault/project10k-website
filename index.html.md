@@ -94,13 +94,13 @@ Michael Johnson Marketing Manager at GlobalTech Solutions.
 
 ## Project10k Blogs
 
-Blog cover
+![Illustration of a laptop and phone showing clean interface layouts in violet and blue light](https://project10k.dev/images/future-of-web-ux-2027.jpg)
 
 APP DESIGN JUL 2026
 
 ### The Future of Web UX: Trends That Will Shape 2027
 
-Blog cover
+![Illustration of a glowing chat bubble connected by beams of light to floating web page cards](https://project10k.dev/images/what-is-aieo.jpg)
 
 AIEO DEC 2026
 
