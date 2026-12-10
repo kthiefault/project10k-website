@@ -41,6 +41,7 @@
         b.setAttribute('aria-pressed', on ? 'true' : 'false');
       });
       $$('.dc-if[data-if="showWeb"]').forEach(function (w) { w.classList.toggle('dc-hide', !(id === 'all' || id === 'web')); });
+      $$('.dc-if[data-if="showWorkflow"]').forEach(function (w) { w.classList.toggle('dc-hide', !(id === 'all' || id === 'web' || id === 'content')); });
       $$('.dc-if[data-if="showDemos"]').forEach(function (w) { w.classList.toggle('dc-hide', !(id === 'all' || id === 'demo' || id === 'content')); });
     };
     filters.forEach(function (b) { b.addEventListener('click', function () { pick(b.dataset.key); }); });

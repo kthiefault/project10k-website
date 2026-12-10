@@ -30,9 +30,9 @@ Salt & Ember Cooked over open fire.
 
 ## Workflow
 
-WEB APP DEC 2026
+WEB APP · CONTENT DEC 2026
 
-[VISIT SITE ↗](https://build-workflow.com)
+[VISIT SITE ↗](https://build-workflow.com) [CONTENT PACK ↗](https://project10k.dev/workflow-content-pack.html)
 
 ## Finance Management System
 
