@@ -28,6 +28,12 @@ Salt & Ember Cooked over open fire.
 
 [VIEW DEMO SITE ↗](https://project10k.dev/salt-and-ember.html) [CONTENT PACK ↗](https://project10k.dev/salt-and-ember-content-pack.html)
 
+## Workflow
+
+WEB APP DEC 2026
+
+[VISIT SITE ↗](https://www.build-workflow.com)
+
 ## Finance Management System
 
 WEB APP MAY 2026
