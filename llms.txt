@@ -14,7 +14,7 @@ Every page on https://project10k.dev has a plain markdown copy at the same addre
 
 - [Home](https://project10k.dev/index.html.md): Project10k builds digital content that drives growth: video, social and articles, optimized for SEO and AIEO so you get found on Google and cited by AI.
 - [Services](https://project10k.dev/services.html.md): Three services that work together: Create Content, SEO & AIEO (AI Engine Optimization), and Maintenance & Growth. See what is included in each.
-- [Portfolio](https://project10k.dev/portfolio.html.md): Demo websites and content packs by Project10k for a luxury condo tower, an advanced CPA firm and a wood-fired restaurant.
+- [Portfolio](https://project10k.dev/portfolio.html.md): Websites and content packs by Project10k for Workflow, a luxury condo tower, an advanced CPA firm and a wood-fired restaurant.
 - [About](https://project10k.dev/about.html.md): Project10k is a content studio. We create stories, videos and articles, then make sure search engines and AI assistants send people your way.
 - [Blog](https://project10k.dev/blog.html.md): Articles on content strategy, SEO, AIEO and AI search from the Project10k team.
 - [Contact](https://project10k.dev/contact.html.md): Tell Project10k about your project: content creation, SEO and AIEO, or ongoing growth. We reply with next steps.
@@ -31,6 +31,7 @@ Every page on https://project10k.dev has a plain markdown copy at the same addre
 
 Portfolio demos for fictional brands (Halden Residences, Ashford & Vale CPA, Salt & Ember), made to show Project10k’s work.
 
+- [Workflow content pack](https://project10k.dev/workflow-content-pack.html.md): Content pack by Project10k for Workflow, a business operating system design firm in Coeur d'Alene, Idaho: social posts, a reel storyboard, a founder post, an SEO article plan, AIEO answers, an interactive profit-leak tool and an email.
 - [Halden Residences demo site](https://project10k.dev/halden.html.md): Demo website by Project10k for a fictional 42-storey waterfront condo tower: architectural render, residences, amenities and a register-interest form.
 - [Halden Residences content pack](https://project10k.dev/halden-content-pack.html.md): Example content pack for a condo launch: social posts, a reel storyboard, an SEO article plan, AIEO answers and an email newsletter.
 - [Ashford & Vale CPA demo site](https://project10k.dev/ashford-vale.html.md): Demo website by Project10k for a fictional advanced CPA firm: tax planning, outsourced CFO, entity structuring and a consultation form.
