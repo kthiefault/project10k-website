@@ -2,7 +2,11 @@
 
 Static website for **Project10k**, a content studio: digital content, SEO & AIEO, and maintenance & growth. Live address: https://project10k.dev
 
-Plain HTML, CSS and a little JavaScript. No build step and no dependencies, so it deploys as-is to Vercel, Netlify, GitHub Pages or any static host. Publish this folder as the site root, so `robots.txt`, `sitemap.xml` and `llms.txt` sit at the top of the domain.
+Plain HTML, CSS and a little JavaScript. No build step and no dependencies.
+
+## Deploying
+
+The site is served by the Cloudflare Worker `project10k` (static assets only, configured in `wrangler.jsonc`). Workers Builds is connected to this repository, so **every push to `main` deploys automatically** with `npx wrangler deploy`. `.assetsignore` keeps repo-only files (README, config) off the site. Missing pages get `404.html`.
 
 ## Pages
 
