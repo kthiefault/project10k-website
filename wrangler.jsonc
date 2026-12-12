@@ -16,5 +16,9 @@
   // The inbox is the LEAD_INBOX variable, set in the Cloudflare dashboard
   // (kept out of this public repo); keep_vars stops deploys from wiping it.
   "send_email": [{ "name": "LEAD_EMAIL" }],
-  "keep_vars": true
+  "keep_vars": true,
+  // Branch preview builds (wrangler preview) need their own copy of the bindings.
+  "previews": {
+    "send_email": [{ "name": "LEAD_EMAIL" }]
+  }
 }
