@@ -40,7 +40,7 @@ The site is served by the Cloudflare Worker `project10k` (static assets only, co
 
 ## Before going live
 
-- **Forms** only show a thank-you message. Connect them to a form service (Formspree, Netlify Forms, etc.) in `site.js`.
+- **Forms:** the contact form posts to `/api/lead` (in `src/worker.js`), which emails each message to leads@project10k.dev through Cloudflare Email Routing (`LEAD_EMAIL` binding; the inbox is the `LEAD_INBOX` dashboard variable). The demo-page forms only show a thank-you message.
 - **Placeholders** in square brackets (team names, prices, contact details, city names) and grey picture boxes need real content and images.
 - After launch, submit `https://project10k.dev/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
 - The three demo brands are fictional and are labelled as such on every demo page.

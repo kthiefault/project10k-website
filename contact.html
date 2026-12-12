@@ -91,14 +91,16 @@ label{display:block;font-size:13px;font-weight:500;margin-bottom:8px}
 </div>
 </div>
 <div class="dc-if" data-if="notSent">
-<form data-on-submit="submit" style="display: flex; flex-direction: column; gap: 20px">
+<form data-on-submit="submit" data-lead style="display: flex; flex-direction: column; gap: 20px">
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px">
-<div><label for="c-name">Name</label><input id="c-name" type="text" required autocomplete="name"></div>
-<div><label for="c-email">Email</label><input id="c-email" type="email" required autocomplete="email"></div>
+<div><label for="c-name">Name</label><input id="c-name" name="name" type="text" required autocomplete="name"></div>
+<div><label for="c-email">Email</label><input id="c-email" name="email" type="email" required autocomplete="email"></div>
 </div>
-<div><label for="c-company">Company</label><input id="c-company" type="text" autocomplete="organization"></div>
-<div><label for="c-service">What do you need?</label><select id="c-service"><option>Create Content</option><option>SEO & AIEO</option><option>Maintenance & Growth</option><option>Not sure yet</option></select></div>
-<div><label for="c-msg">Tell us about your project</label><textarea id="c-msg" rows="5"></textarea></div>
+<div><label for="c-company">Company</label><input id="c-company" name="company" type="text" autocomplete="organization"></div>
+<div><label for="c-service">What do you need?</label><select id="c-service" name="service"><option>Create Content</option><option>SEO & AIEO</option><option>Maintenance & Growth</option><option>Not sure yet</option></select></div>
+<div><label for="c-msg">Tell us about your project</label><textarea id="c-msg" name="message" rows="5"></textarea></div>
+<div aria-hidden="true" style="position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden"><label for="c-website">Leave this empty</label><input id="c-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+<p data-lead-error role="alert" hidden style="margin: 0; color: #b42318; font-size: 14px">Something went wrong sending your message. Please try again, or email <a href="mailto:info@project10k.dev">info@project10k.dev</a>.</p>
 <button type="submit" style="align-self: flex-start; min-height: 52px; padding: 0 26px; border: 0; border-radius: 999px; background: #0a0a0a; color: #fff; font: inherit; font-size: 13px; font-weight: 500; letter-spacing: 0.02em; cursor: pointer">SEND MESSAGE</button>
 </form>
 </div>
