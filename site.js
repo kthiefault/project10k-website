@@ -14,11 +14,31 @@
     });
   }
 
-  // Forms: show the thank-you message. (Connect a form service here to receive submissions.)
+  // Forms: show the thank-you message. Forms marked data-lead (the contact page)
+  // are sent first to /api/lead, which emails them to leads@project10k.dev.
   $$('form[data-on-submit]').forEach(function (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      showSent(form, true);
+      if (!form.hasAttribute('data-lead')) { showSent(form, true); return; }
+      var btn = form.querySelector('[type="submit"]');
+      var err = form.querySelector('[data-lead-error]');
+      var label = btn ? btn.textContent : '';
+      if (err) err.hidden = true;
+      if (btn) { btn.disabled = true; btn.textContent = 'SENDING…'; }
+      var data = {};
+      new FormData(form).forEach(function (v, k) { data[k] = v; });
+      fetch('/api/lead', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data)
+      }).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        showSent(form, true);
+      }).catch(function () {
+        if (err) err.hidden = false;
+      }).then(function () {
+        if (btn) { btn.disabled = false; btn.textContent = label; }
+      });
     });
   });
   $$('[data-on-click="reset"]').forEach(function (btn) {
