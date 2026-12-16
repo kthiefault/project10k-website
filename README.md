@@ -25,6 +25,7 @@ The site is served by the Cloudflare Worker `project10k` (static assets only, co
 | `future-of-web-ux-2027.html` | Article: The Future of Web UX: Trends That Will Shape 2027 |
 | `workflow-content-pack.html` | Content pack: Workflow (client, build-workflow.com) |
 | `commercial-renders.html` | Commercial Renders (3D render service; images in `images/renders/`) |
+| `thomas-george/` | Thomas George concept site (photoreal renders, floor picker, floor plans, 360° tours). Served at `/thomas-george/`; marked noindex and "not affiliated" |
 | `ashford-vale.html`, `ashford-vale-content-pack.html` | Demo: Ashford & Vale CPA |
 | `salt-and-ember.html`, `salt-and-ember-content-pack.html` | Demo: Salt & Ember (restaurant) |
 
