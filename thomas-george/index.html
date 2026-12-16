@@ -180,6 +180,13 @@ dialog::backdrop{background:rgba(8,10,12,.72)}
 @media(max-width:860px){.dl{grid-template-columns:minmax(0,1fr);overflow:auto}.dv{min-height:52vh}}
 
 dialog .di h3{font-size:38px}
+.wv{position:absolute;inset:0;z-index:300;background:#000}
+.wv[hidden]{display:none}
+.wv video{width:100%;height:100%;object-fit:contain;display:block;background:#000}
+.wv .back{position:absolute;right:14px;top:14px;color:#fff;background:rgba(21,27,30,.7);min-height:40px;padding:0 16px;font-size:14px}
+.wv .back:hover{background:#fff;color:var(--ink)}
+.rooms button.watch{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.rooms button.watch:hover{background:var(--lake);border-color:var(--lake)}
 dialog .spec b{font-family:var(--wide);font-weight:400;font-stretch:112%}
 .tbd b{font-family:var(--wide)!important;font-weight:400!important}
 </style>
@@ -255,7 +262,7 @@ dialog .spec b{font-family:var(--wide);font-weight:400;font-stretch:112%}
 
 <dialog id="dlg" aria-labelledby="dTitle" data-lenis-prevent>
   <div class="dl">
-    <div class="dv"><div id="pv"></div><div class="tbd" id="soon" hidden><div><b>360° tour in production</b>This layout's walk-through is being rendered now. The floor plan is ready to view.</div></div></div>
+    <div class="dv"><div id="pv"></div><div class="wv" id="wv" hidden><video id="wvid" controls playsinline preload="none"></video><button type="button" class="btn back" id="wvBack">Back to 360° tour</button></div><div class="tbd" id="soon" hidden><div><b>360° tour in production</b>This layout's walk-through is being rendered now. The floor plan is ready to view.</div></div></div>
     <div class="di">
       <header><div><small id="dFloor" style="color:var(--mute)"></small><h3 id="dTitle"></h3></div><button class="x" id="dClose" aria-label="Close">×</button></header>
       <ul class="spec" id="dSpec"></ul>
@@ -319,6 +326,8 @@ FLOORS.push({n:15,plan:null,units:[],note:'Floor plans for level 15 have not bee
 add(16,'p16',[[2401,'3 + library','2.5'],[2214,'2 + den','3']],['T1718-01','T16-02'],'A third residence on this level; plan on request');
 add(17,'p17',[[2401,'3 + library','2.5'],[3032,'3','3.5']],'T1718'); add(18,'p18',[[2401,'3 + library','2.5'],[3032,'3','3.5']],'T1718','Penthouse level beneath the roof canopy');
 let TOURS={};
+// Rendered video walkthroughs, by tour id (only the finished 04 corner layout so far)
+const VIDEOS={'T714-04':{src:'video/walk-04.mp4',poster:'video/walk-04.jpg'}};
 
 
 // ---------- directory of every residence ----------
@@ -332,7 +341,7 @@ function unitBtn(u){
   b.querySelector('.no').textContent='Residence '+u.no;
   b.querySelector('.sf').textContent=fmt(u.sf)+' sq ft';
   b.querySelector('.bb').textContent=`${bedTxt(u.bd)}, ${u.ba} bath`;
-  const tg=b.querySelector('.tag');tg.textContent=has?'Floor plan and 360° tour':'Floor plan, tour coming soon';if(!has)tg.classList.add('later');
+  const tg=b.querySelector('.tag');tg.textContent=has?(VIDEOS[u.tour]?'Floor plan, 360° tour and video':'Floor plan and 360° tour'):'Floor plan, tour coming soon';if(!has)tg.classList.add('later');
   return b;
 }
 const BASE={
@@ -452,6 +461,7 @@ function openUnit(no){
   img.src=P.img;img.alt='Floor '+f.n+' plan with residence '+u.no+' marked';
   if(u.pin){pin.hidden=false;pin.style.left=(u.pin[0]/P.w*100)+'%';pin.style.top=(u.pin[1]/P.h*100)+'%'}else pin.hidden=true;
   const rooms=document.getElementById('dRooms');rooms.innerHTML='';
+  hideWalk();
   if(viewer){viewer.destroy();viewer=null}
   document.getElementById('pv').innerHTML='';
   const T=TOURS[u.tour];document.getElementById('soon').hidden=!!T;
@@ -459,6 +469,8 @@ function openUnit(no){
   if(history.replaceState) history.replaceState(null,'','#unit-'+u.no);
   if(!T) return;
   const mark=id=>rooms.querySelectorAll('button').forEach(b=>b.setAttribute('aria-current',b.dataset.scene===id));
+  const V=VIDEOS[u.tour];
+  if(V){const w=document.createElement('button');w.type='button';w.className='watch';w.textContent='Watch the walkthrough';w.addEventListener('click',()=>showWalk(V));rooms.appendChild(w)}
   for(const s of T.stops){const b=document.createElement('button');b.type='button';b.textContent=s.name;b.dataset.scene=s.id;rooms.appendChild(b)}
   const pv=document.getElementById('pv');let started=false;
   const flat=()=>{if(started)return;started=true;viewer=flatTour(pv,T,mark)};
@@ -467,10 +479,13 @@ function openUnit(no){
   else if(window.makeTour) start();
   else{addEventListener('psv-ready',start,{once:true});setTimeout(()=>{if(!started)flat()},5000)}
 }
-function closeUnit(){if(viewer){viewer.destroy();viewer=null}dlg.close();document.documentElement.style.overflow='';if(history.replaceState) history.replaceState(null,'','#floors')}
+function showWalk(V){const w=document.getElementById('wv'),v=document.getElementById('wvid');if(!v.src.endsWith(V.src)){v.poster=V.poster;v.src=V.src}w.hidden=false;const p=v.play();if(p&&p.catch)p.catch(()=>{});document.getElementById('wvBack').focus({preventScroll:true})}
+function hideWalk(){const w=document.getElementById('wv'),v=document.getElementById('wvid');v.pause();w.hidden=true}
+document.getElementById('wvBack').addEventListener('click',hideWalk);
+function closeUnit(){hideWalk();if(viewer){viewer.destroy();viewer=null}dlg.close();document.documentElement.style.overflow='';if(history.replaceState) history.replaceState(null,'','#floors')}
 document.addEventListener('click',e=>{
   const u=e.target.closest('.unit');if(u) openUnit(u.dataset.unit);
-  const r=e.target.closest('#dRooms button');if(r&&viewer) viewer.go(r.dataset.scene);
+  const r=e.target.closest('#dRooms button:not(.watch)');if(r){hideWalk();if(viewer) viewer.go(r.dataset.scene)}
   if(e.target===dlg) closeUnit();
 });
 document.getElementById('dClose').addEventListener('click',closeUnit);
