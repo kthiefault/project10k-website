@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Thomas George · Concept Site by Project10k</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Concept sales site by Project10k: rise through an 18-story lakeside condo tower floor by floor and open each residence in 360°. Not affiliated with the Thomas George or its developer.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="claude:search" content="A sales website for an 18-story condominium tower on a lake. Scrolling rises through a 3D model of the tower floor by floor, highlighting each level and listing its residences; each residence opens with its floor plan and a 360-degree virtual tour. Styled like a luxury property brochure in white, black and brass, with a dusk hero rendering, amenities, location and contact sections.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/core@5.15.1/index.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/virtual-tour-plugin@5.15.1/index.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/map-plugin@5.15.1/index.min.css">
+<style>
+/* VOICE: quiet lakeside luxury, a printed sales brochure come to life
+   IDEA: the tower's own section drawing: you ride the elevator up, floor by floor
+   PICTURE: dusk hero rendering, then a live 3D tower whose active floor glows brass
+   COLOUR and TYPE: tower white, mullion black, pendant brass; Bodoni Moda display, Inter text
+   LAYOUT: full-bleed hero, sticky tower beside a column of floors, then amenities, place, contact */
+:root{color-scheme:light dark;--bg:light-dark(#f6f5f2,#101112);--panel:light-dark(#fff,#18191b);--ink:light-dark(#141414,#efece6);--mute:light-dark(#67635c,#a39e95);--line:light-dark(#dedad3,#2b2c2e);--brass:#a8823f;--night:#14181d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:500;line-height:1.05;text-wrap:balance;margin:0}
+a{color:inherit}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+button{font:inherit}
+:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="p10k-badge" href="/portfolio.html">Concept site by <b>Project10k</b> · not affiliated with the Thomas George, Front Row Properties or Coldwell Banker <span aria-hidden="true">→</span></a>
+<style>
+.p10k-badge{position:fixed;left:12px;bottom:12px;z-index:60;max-width:calc(100vw - 24px);padding:9px 14px;border-radius:999px;background:rgba(10,12,14,.82);color:#fff;font:500 12px/1.35 Inter,system-ui,sans-serif;text-decoration:none;backdrop-filter:blur(6px);box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.p10k-badge b{font-weight:600}
+.p10k-badge:hover{background:#000}
+</style>
+
+<style>
+.nav{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px max(4vw,16px);color:#fff;background:linear-gradient(rgba(10,12,14,.55),rgba(10,12,14,0));transition:background .3s,color .3s}
+.nav.solid{background:var(--panel);color:var(--ink);border-bottom:1px solid var(--line)}
+.brand{font-family:"Bodoni Moda",Georgia,serif;font-size:20px;letter-spacing:.06em;text-decoration:none;white-space:nowrap}
+.nav nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav nav a{text-decoration:none;font-size:14px;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center}
+.nav nav a:hover{color:var(--brass)}
+@media(max-width:600px){.nav nav a:not(.cta){display:none}}
+.cta{border:1px solid currentColor}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;background:#1b1d22 url(hero.jpg?v=hf1) center 35%/cover no-repeat}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,12,16,.6),rgba(10,12,16,0) 62%),linear-gradient(180deg,rgba(10,12,16,.1) 40%,rgba(10,12,16,.78))}
+.hero .in{position:relative;z-index:1;padding:0 max(5vw,16px) clamp(36px,7vh,80px);max-width:1240px;width:100%;margin:0 auto}
+.hero small{display:block;font-size:15px;opacity:.85;margin-bottom:10px}
+.hero h1{font-size:clamp(44px,7.5vw,96px)}
+.hero p{max-width:560px;font-size:17px;opacity:.92;margin:14px 0 26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;background:var(--brass);color:#fff;text-decoration:none;border:0;cursor:pointer;font-weight:500}
+.btn.ghost{background:transparent;border:1px solid currentColor;color:inherit;margin-left:8px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line);background:var(--panel)}
+.facts div{padding:22px max(2vw,14px);border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:clamp(26px,3vw,38px);line-height:1.1}
+.facts span{color:var(--mute);font-size:14px}
+@media(max-width:700px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+</style>
+<header class="nav" id="nav">
+  <a class="brand" href="#top">THOMAS GEORGE</a>
+  <nav aria-label="Sections"><a href="#ascent">Walkthrough</a><a href="#residences">Residences</a><a href="#amenities">Amenities</a><a href="#place">Location</a><a class="cta" href="#contact">Contact</a></nav>
+</header>
+<section class="hero" id="top" aria-label="The Thomas George at dusk">
+  <div class="in">
+    <small>116 S 3rd Street · Coeur d'Alene, Idaho</small>
+    <h1>The Thomas George</h1>
+    <p>Sixty private residences above McEuen Park, steps from the lake and Tubbs Hill. Rise through the tower floor by floor and walk each home in 360°.</p>
+    <a class="btn" href="#residences">Explore the residences</a><a class="btn ghost" href="#contact">Book a showing</a>
+  </div>
+</section>
+<section class="facts" aria-label="Building facts">
+  <div><b>18</b><span>stories</span></div>
+  <div><b>60</b><span>residences, floors 4–18</span></div>
+  <div><b>785–3,032</b><span>square feet</span></div>
+  <div><b>120</b><span>private garage stalls</span></div>
+</section>
+
+<style>
+.walk{position:relative;background:#0b0e13;color:#fff}
+.wstage{position:sticky;top:0;height:100svh;overflow:hidden}
+.wstage{background:#0b0e13}
+#flyfill{position:absolute;inset:-60px;width:calc(100% + 120px);height:calc(100% + 120px);filter:blur(36px) brightness(.5) saturate(1.1);pointer-events:none}
+.wstage video{box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.wstage video{position:absolute;left:0;top:0;width:100%;height:150%;object-fit:fill;display:block;background:#0b0e13;clip-path:inset(0 0 33.334% 0)}
+#flyhl{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.wshade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(8,10,14,.72) 0%,rgba(8,10,14,.25) 38%,rgba(8,10,14,0) 55%,rgba(8,10,14,.35) 78%,rgba(8,10,14,.7) 100%),linear-gradient(0deg,rgba(8,10,14,.55),rgba(8,10,14,0) 35%)}
+.wl{position:absolute;left:max(5vw,20px);top:50%;transform:translateY(-42%);width:min(440px,46vw)}
+.wl small{display:block;font-size:14px;letter-spacing:.02em;color:#d9c39a;margin-bottom:6px}
+.wnum{height:clamp(96px,15vw,184px);overflow:hidden;font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:clamp(96px,15vw,184px);line-height:1;margin:-6px 0 4px}
+.wnum span{display:block}
+.wl b{display:block;font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:clamp(26px,3vw,40px);line-height:1.08;text-wrap:balance}
+.wl p{margin:10px 0 0;color:rgba(255,255,255,.82);font-size:16px;max-width:400px}
+.wcta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.wright{position:absolute;right:max(3vw,16px);top:84px;bottom:28px;width:min(360px,32vw);display:flex;flex-direction:column;gap:12px}
+.wx{position:relative;flex:0 0 auto;height:min(34vh,300px);border:1px solid rgba(255,255,255,.14);background:rgba(10,14,20,.42);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.wx[hidden]{display:none}
+.wx canvas{position:absolute;inset:0;width:100%;height:100%}
+.wx span{position:absolute;left:10px;top:8px;font-size:12px;color:rgba(255,255,255,.7)}
+.wpanel{flex:1 1 auto;min-height:0;overflow:auto;display:flex;flex-direction:column;gap:8px;padding-right:2px;scrollbar-width:thin}
+.wpanel>*{flex:0 0 auto}
+.wpanel .unit{background:rgba(12,16,22,.62);border:1px solid rgba(255,255,255,.16);color:#fff;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:12px 14px}
+.wpanel .unit .no{font-size:22px}.wpanel .unit .bb{color:rgba(255,255,255,.7)}
+.wpanel .note{background:rgba(12,16,22,.62);border:1px solid rgba(255,255,255,.16);padding:14px;color:rgba(255,255,255,.85);font-size:15px}
+.wpanel ul{margin:0;padding:14px 14px 14px 30px;background:rgba(12,16,22,.62);border:1px solid rgba(255,255,255,.16);font-size:15px;line-height:1.7}
+.wladder{position:absolute;left:14px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column-reverse;gap:2px}
+.wladder button{all:unset;cursor:pointer;display:block;width:26px;height:20px;font-size:11px;line-height:20px;text-align:center;color:rgba(255,255,255,.5);border-left:2px solid rgba(255,255,255,.18)}
+.wladder button.on{color:#fff;border-color:var(--brass);font-weight:600}
+.wladder button:focus-visible{outline:2px solid var(--brass)}
+.wbar{position:absolute;left:0;bottom:0;height:3px;background:var(--brass);width:0}
+.wload{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-size:13px;color:rgba(255,255,255,.75)}
+.whint{position:absolute;left:50%;bottom:44px;transform:translateX(-50%);font-size:13px;color:rgba(255,255,255,.8);transition:opacity .4s}
+@media(max-width:900px){.wl{top:auto;bottom:auto;top:76px;transform:none;width:auto;right:16px;left:16px}.wnum{height:88px;font-size:88px}.wl p{display:none}
+.wright{left:0;right:0;top:auto;bottom:10px;width:auto;height:auto}.wx,.wladder{display:none}
+.wpanel{flex-direction:row;overflow-x:auto;overflow-y:hidden;padding:0 16px;scroll-snap-type:x mandatory}.wpanel>*{flex:0 0 76%;scroll-snap-align:start}}
+.dv .doll{position:absolute;inset:0;z-index:5;background:#0b0e13;transition:opacity .9s ease}
+.dv .doll video{width:100%;height:100%;object-fit:cover;display:block}
+.dv .doll.out{opacity:0;pointer-events:none}
+.dv .doll .cap{position:absolute;left:16px;bottom:14px;color:#fff;font-size:13px;letter-spacing:.02em;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+.dv .doll .cap b{display:block;font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:24px;letter-spacing:0}
+.dv .doll .skip{position:absolute;right:14px;bottom:14px;background:rgba(12,16,22,.66);color:#fff;border:1px solid rgba(255,255,255,.3);padding:8px 14px;font:500 13px Inter,system-ui,sans-serif;cursor:pointer}
+.dv .doll .skip:hover{border-color:var(--brass)}
+.dir{background:var(--bg)}
+.dir h2{font-size:clamp(32px,4vw,48px)}
+.dir>.wrap>p{color:var(--mute);margin:10px 0 24px;max-width:560px}
+.frow{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:18px 0;border-top:1px solid var(--line)}
+.frow h3{font-size:26px}.frow h3 small{display:block;font-family:Inter,sans-serif;font-size:13px;color:var(--mute);margin-top:4px}
+.units{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
+.unit{display:flex;flex-direction:column;gap:2px;text-align:left;background:var(--panel);border:1px solid var(--line);padding:14px;cursor:pointer;color:var(--ink);min-height:44px;transition:border-color .2s,transform .2s}
+.unit:hover{border-color:var(--brass);transform:translateY(-2px)}
+.unit:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+.unit .no{font-family:"Bodoni Moda",Georgia,serif;font-size:24px;line-height:1.1}
+.unit .sf{font-weight:600}.unit .bb{color:var(--mute);font-size:14px}
+.unit .tag{margin-top:6px;font-size:13px;color:var(--brass);font-weight:500}.unit .tag.later{color:var(--mute);font-weight:400}
+.frow .empty{color:var(--mute);border:1px dashed var(--line);padding:14px;margin:0}
+@media(max-width:600px){.frow{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="walk" id="ascent" aria-label="Scroll walkthrough: rise up the tower floor by floor">
+  <div class="wstage"><canvas id="flyfill" width="64" height="36" aria-hidden="true"></canvas>
+    <video id="flyv" muted playsinline preload="auto" aria-hidden="true" disablepictureinpicture></video>
+    <div class="wshade"></div>
+    <canvas id="flyhl" aria-hidden="true"></canvas>
+    <div class="wl" aria-live="polite">
+      <small id="wKicker">Street level</small>
+      <div class="wnum" aria-hidden="true"><span id="wNum"></span></div>
+      <b id="wTitle">Front Avenue and 3rd</b>
+      <p id="wSub">Scroll to rise through the tower, floor by floor.</p>
+      <div class="wcta" id="wCta"></div>
+    </div>
+    <div class="wright">
+      <div class="wx"><canvas id="tower" aria-label="3D model of the tower with the current floor highlighted"></canvas><span>Live tower</span></div>
+      <div class="wpanel" id="wPanel"></div>
+    </div>
+    <nav class="wladder" id="wLadder" aria-label="Jump to floor"></nav>
+    <div class="whint" id="wHint">Scroll to rise</div>
+    <div class="wload" id="flyload">Loading the walkthrough…</div>
+    <div class="wbar" id="flybar"></div>
+  </div>
+</section>
+
+<section class="band dir" id="residences" aria-label="All residences"><div class="wrap">
+  <h2>Every residence</h2>
+  <p>Jump straight to any home. Each one opens with its floor plan and a 360° walk-through.</p>
+  <div id="floors"></div>
+</div></section>
+
+<style>
+.am{background:var(--panel)}
+.am h2,.pl h2,.ct h2{font-size:clamp(32px,4vw,48px);margin-bottom:24px}
+.amg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.amg div{background:var(--panel);padding:24px}
+.amg b{display:block;font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:22px;margin-bottom:4px}
+.amg span{color:var(--mute);font-size:15px}
+@media(max-width:800px){.amg{grid-template-columns:minmax(0,1fr)}}
+.pl .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.pl img{width:100%;height:auto;display:block}
+.pl ul{list-style:none;margin:0;padding:0}
+.pl li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.pl li b{font-weight:500}.pl li span{color:var(--mute);white-space:nowrap}
+@media(max-width:800px){.pl .cols{grid-template-columns:minmax(0,1fr)}}
+.ct{background:var(--night);color:#efece6}
+.ct .cols{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:end}
+.ct p{color:#c9c4ba;max-width:520px}
+.card{border:1px solid #3a3d42;padding:24px}
+.card b{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:26px;display:block}
+.card a,.card span{display:block;color:#efece6;text-decoration:none;padding:6px 0}
+.card a:hover{color:var(--brass)}
+@media(max-width:800px){.ct .cols{grid-template-columns:minmax(0,1fr)}}
+footer{padding:24px max(5vw,16px);font-size:13px;color:var(--mute);background:var(--bg)}
+</style>
+<section class="band am" id="amenities"><div class="wrap">
+  <h2>Life inside the tower</h2>
+  <div class="amg">
+    <div><b>Indoor pool</b><span>Indoor pool beside an open-air lounge terrace on the amenity level.</span></div>
+    <div><b>Fitness center</b><span>Equipped gym with views toward Lake Coeur d'Alene.</span></div>
+    <div><b>Golf simulator</b><span>Play the course year-round, whatever the weather.</span></div>
+    <div><b>Resident lounge</b><span>A shared living room for owners and guests.</span></div>
+    <div><b>Clubhouse kitchen</b><span>Room to host community dinners and events.</span></div>
+    <div><b>Private garage</b><span>Five secure levels, 120 stalls reserved for residents.</span></div>
+  </div>
+</div></section>
+
+<section class="band pl" id="place"><div class="wrap cols">
+  <img src="hero.jpg?v=hf1" alt="Dusk rendering of the tower beside McEuen Park, Tubbs Hill and Lake Coeur d'Alene" loading="lazy">
+  <div>
+    <h2>At the corner of 3rd and Front</h2>
+    <ul>
+      <li><b>McEuen Park</b><span>across Front Ave</span></li>
+      <li><b>Third Street boat launch</b><span>a short walk south</span></li>
+      <li><b>Tubbs Hill trails</b><span>beyond the park</span></li>
+      <li><b>The Coeur d'Alene Resort</b><span>about a block west</span></li>
+      <li><b>Sherman Avenue shops and dining</b><span>one block north</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band ct" id="contact"><div class="wrap cols">
+  <div><h2>Arrange a private showing</h2><p>Tour the sales office at 116 S 3rd Street, or ask for current availability, pricing and the floor plans for levels 15 and 16.</p></div>
+  <div class="card"><b>Hayden Anderl</b><span>Coldwell Banker Schneidmiller Realty</span><span>208-964-0234</span><a href="tel:+12089640234">Call</a><span>hayden@cbinw.com</span><a href="mailto:hayden@cbinw.com">Email</a></div>
+</div></section>
+<footer>Renderings and 360° tours are artist's illustrations, virtually staged; furnishings, finishes and views may vary. Square footage and room counts are taken from published floor plans; confirm with the sales office.<br>Concept site designed and built by <a href="/">Project10k</a> on its own initiative. Not affiliated with or endorsed by the Thomas George, Front Row Properties or Coldwell Banker Schneidmiller Realty.</footer>
+
+<style>
+dialog{border:0;padding:0;width:min(1200px,96vw);max-height:94vh;background:var(--panel);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.45)}
+dialog::backdrop{background:rgba(8,10,12,.72)}
+.dl{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);max-height:94vh}
+.dv{position:relative;background:#0e0e0e;min-height:min(62vh,600px)}
+#pv{position:absolute;inset:0}
+.flat{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:none;display:block}
+.flat:active{cursor:grabbing}
+.flatlinks button{position:absolute;transform:translate(-50%,-50%);min-height:40px;padding:0 14px;border:1px solid rgba(255,255,255,.7);background:rgba(10,12,16,.62);color:#fff;font:500 14px Inter,sans-serif;cursor:pointer;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);white-space:nowrap}
+.flatlinks button::before{content:"→ "}
+.flathint{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);color:#fff;background:rgba(10,12,16,.6);padding:5px 12px;font-size:13px;pointer-events:none;transition:opacity .5s}
+.flatzoom{position:absolute;right:12px;bottom:12px;display:flex;gap:6px}
+.flatzoom button{width:40px;height:40px;border:1px solid rgba(255,255,255,.5);background:rgba(10,12,16,.6);color:#fff;font-size:20px;cursor:pointer}
+.psv-container{--psv-loader-color:#a8823f}
+.tbd[hidden]{display:none}
+.tbd{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:#ddd;padding:24px;background:#16181b}
+.tbd b{display:block;font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:26px;color:#fff;margin-bottom:6px}
+.di{padding:22px;overflow:auto;display:flex;flex-direction:column;gap:14px}
+.di header{display:flex;justify-content:space-between;align-items:start;gap:12px}
+.di h3{font-size:38px}
+.x{min-width:44px;min-height:44px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer;font-size:20px}
+.spec{display:flex;flex-wrap:wrap;gap:4px 22px;margin:0;padding:0;list-style:none}
+.spec b{display:block;font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:22px}
+.spec span{color:var(--mute);font-size:13px}
+.rooms{display:flex;flex-wrap:wrap;gap:6px}
+.rooms button{min-height:40px;padding:0 12px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+.rooms button[aria-current=true]{border-color:var(--brass);box-shadow:inset 0 -2px 0 var(--brass)}
+.fp{position:relative;border:1px solid var(--line);background:#fff}
+.fp img{display:block;width:100%;height:auto}
+.pin{position:absolute;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:var(--brass);border:3px solid #fff;box-shadow:0 0 0 6px rgba(168,130,63,.35)}
+.di .note{font-size:12.5px;color:var(--mute);margin:0}
+@media(max-width:860px){.dl{grid-template-columns:minmax(0,1fr);overflow:auto}.dv{min-height:52vh}}
+</style>
+<dialog id="dlg" aria-labelledby="dTitle" data-lenis-prevent>
+  <div class="dl">
+    <div class="dv"><div id="pv"></div><div class="tbd" id="soon" hidden><div><b>360° tour in production</b>This layout's walk-through is being rendered now. The floor plan is ready to view.</div></div></div>
+    <div class="di">
+      <header><div><small id="dFloor" style="color:var(--mute)"></small><h3 id="dTitle"></h3></div><button class="x" id="dClose" aria-label="Close">×</button></header>
+      <ul class="spec" id="dSpec"></ul>
+      <div class="rooms" id="dRooms"></div>
+      <div class="fp"><img id="dPlan" alt=""><span class="pin" id="dPin"></span></div>
+      <p class="note">Artist's rendering, virtually staged. Views shown are from a typical floor of this layout and vary by level.</p>
+    </div>
+  </div>
+</dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.min.js"></script>
+<script type="importmap">{"imports":{
+  "three":"https://cdn.jsdelivr.net/npm/three@0.185.1/build/three.module.js",
+  "@photo-sphere-viewer/core":"https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/core@5.15.1/index.module.js",
+  "@photo-sphere-viewer/virtual-tour-plugin":"https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/virtual-tour-plugin@5.15.1/index.module.js",
+  "@photo-sphere-viewer/map-plugin":"https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/map-plugin@5.15.1/index.module.js"}}</script>
+<script type="module">
+import { Viewer } from '@photo-sphere-viewer/core';
+import { VirtualTourPlugin } from '@photo-sphere-viewer/virtual-tour-plugin';
+import { MapPlugin } from '@photo-sphere-viewer/map-plugin';
+window.makeTour=(el,T,onNode)=>{
+  const R=Math.PI/180;
+  const nodes=T.stops.map(s=>({id:s.id,panorama:s.file,name:s.name,caption:s.name,
+    map:s.plan?{x:s.plan[0],y:s.plan[1]}:false,
+    links:T.stops.filter(t=>t!==s).map(t=>({nodeId:t.id,position:{yaw:Math.atan2(t.w[0]-s.w[0],t.w[1]-s.w[1]),pitch:-0.22}}))}));
+  const first=T.stops[0];
+  const hasMap=!!(T.plan&&first.plan);
+  const plugins=[[VirtualTourPlugin,{positionMode:'manual',renderMode:'3d',nodes,startNodeId:first.id,...(hasMap?{map:{imageUrl:T.plan}}:{}),transitionOptions:{showLoader:true,speed:'20rpm',effect:'fade',rotation:true}}]];
+  if(hasMap) plugins.unshift([MapPlugin,{imageUrl:T.plan,center:{x:first.plan[0],y:first.plan[1]},rotation:'180deg',size:'190px',position:'bottom left',defaultZoom:70,coneColor:'#a8823f',minimizeOnHotspotClick:false}]);
+  const v=new Viewer({container:el,defaultYaw:(first.yaw||0)*R,defaultPitch:-0.06,defaultZoomLvl:15,touchmoveTwoFingers:false,mousewheelCtrlKey:true,
+    navbar:['zoom','move','caption','fullscreen'],plugins});
+  const vt=v.getPlugin(VirtualTourPlugin);
+  vt.addEventListener('node-changed',({node})=>onNode&&onNode(node.id));
+  return {destroy:()=>v.destroy(),go:id=>vt.setCurrentNode(id),node:()=>vt.getCurrentNode()?.id};
+};
+window.dispatchEvent(new Event('psv-ready'));
+</script>
+<script>
+{
+// ---------- data ----------
+const PLANS={
+  p4:{img:'plan_4.jpg',w:1570,h:1024}, p56:{img:'plan_56.jpg',w:1252,h:1050}, p7:{img:'plan_7.jpg',w:1248,h:1060},
+  p814:{img:'plan_814.jpg',w:928,h:1044}, p16:{img:'plan_16.jpg',w:1022,h:836}, p17:{img:'plan_17.jpg',w:1062,h:1040}, p18:{img:'plan_18.jpg',w:1084,h:1050}
+};
+const T46=[[2166,'3','2'],[2011,'3','2'],[1526,'2','2'],[2356,'3','2'],[2356,'3','2'],[785,'1','1']];
+const T714=[[1365,'2','2'],[1980,'3','2'],[2331,'3','3'],[2403,'3 + den','3']];
+const PIN={
+  p4:[[405,250],[405,770],[690,850],[1145,775],[1135,250],[895,225]],
+  p56:[[230,240],[230,800],[540,890],[1040,810],[1040,240],[760,210]],
+  p7:[[325,300],[380,860],[900,860],[900,215]],
+  p814:[[125,270],[190,825],[720,825],[735,185]],
+  p16:[[175,650],[720,650]], p17:[[200,740],[690,738]], p18:[[380,775],[705,770]]
+};
+const FLOORS=[];
+const add=(n,plan,specs,tourPre,note)=>FLOORS.push({n,plan,note,units:specs.map((s,i)=>({no:String(n)+String(i+1).padStart(2,'0'),sf:s[0],bd:s[1],ba:s[2],tour:Array.isArray(tourPre)?tourPre[i]:tourPre+'-0'+(i+1),pin:PIN[plan]?.[i]}))});
+add(4,'p4',T46,'T46','Extended terraces over the podium');
+add(5,'p56',T46,'T46'); add(6,'p56',T46,'T46');
+add(7,'p7',T714,'T714','Extended terraces over the podium');
+for(let n=8;n<=14;n++) add(n,'p814',T714,'T714');
+FLOORS.push({n:15,plan:null,units:[],note:'Floor plans for level 15 have not been released yet. Ask the sales office.'});
+add(16,'p16',[[2401,'3 + library','2.5'],[2214,'2 + den','3']],['T1718-01','T16-02'],'A third residence on this level; plan on request');
+add(17,'p17',[[2401,'3 + library','2.5'],[3032,'3','3.5']],'T1718'); add(18,'p18',[[2401,'3 + library','2.5'],[3032,'3','3.5']],'T1718','Penthouse level beneath the roof canopy');
+let TOURS={};
+fetch('tours.json?v=hf1').then(r=>r.json()).then(j=>{TOURS=j;renderFloors()}).catch(()=>renderFloors());
+
+// ---------- directory of every residence ----------
+const fmt=n=>n.toLocaleString('en-US');
+const bedTxt=b=>{const m=String(b).match(/^(\d+)\s*\+\s*(.+)$/);return m?`${m[1]} bed + ${m[2]}`:`${b} bed`};
+const floorsEl=document.getElementById('floors');
+function unitBtn(u){
+  const b=document.createElement('button');b.type='button';b.className='unit';b.dataset.unit=u.no;
+  const has=!!TOURS[u.tour];
+  b.innerHTML='<span class="no"></span><span class="sf"></span><span class="bb"></span><span class="tag"></span>';
+  b.querySelector('.no').textContent='Residence '+u.no;
+  b.querySelector('.sf').textContent=fmt(u.sf)+' sq ft';
+  b.querySelector('.bb').textContent=`${bedTxt(u.bd)} · ${u.ba} bath`;
+  const tg=b.querySelector('.tag');tg.textContent=has?'360° tour + floor plan':'Floor plan · tour coming';if(!has)tg.classList.add('later');
+  return b;
+}
+function renderFloors(){
+  floorsEl.innerHTML='';
+  for(const f of FLOORS){
+    const row=document.createElement('div');row.className='frow';row.id='floor-'+f.n;
+    const h=document.createElement('h3');h.textContent='Floor '+f.n;
+    const sm=document.createElement('small');const sfs=f.units.map(u=>u.sf);
+    sm.textContent=f.units.length?`${f.units.length} residences · ${fmt(Math.min(...sfs))}–${fmt(Math.max(...sfs))} sq ft`:'Plans to be released';h.appendChild(sm);
+    row.appendChild(h);
+    if(f.units.length){const box=document.createElement('div');box.className='units';f.units.forEach(u=>box.appendChild(unitBtn(u)));row.appendChild(box)}
+    else{const p=document.createElement('p');p.className='empty';p.textContent=f.note;row.appendChild(p)}
+    floorsEl.appendChild(row);
+  }
+  walk.refreshPanel();openFromHash();
+}
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>innerHeight*0.8),{passive:true});
+
+// ---------- 2D panorama viewer (used when WebGL is unavailable) ----------
+const HAS_GL=(()=>{try{const c=document.createElement('canvas');return !!(c.getContext('webgl2')||c.getContext('webgl'))}catch(e){return false}})();
+function flatTour(el,T,onNode){
+  // a true perspective 360 viewer on a plain 2D canvas: each screen pixel is traced back into the panorama
+  el.innerHTML='<canvas class="flat" aria-label="360° view: drag to look around"></canvas><div class="flatlinks"></div><div class="flathint">Drag to look around</div><div class="flatzoom"><button type="button" data-z="-1" aria-label="Zoom in">+</button><button type="button" data-z="1" aria-label="Zoom out">−</button></div>';
+  const c=el.querySelector('canvas'),ctx=c.getContext('2d'),links=el.querySelector('.flatlinks'),hint=el.querySelector('.flathint');
+  const cache={};let cur=null,pano=null,yaw=0,pitch=-3,fov=82,dead=false,drag=null,raf=0,vy=0,last=0;
+  const norm=a=>((a+540)%360)-180,D=180/Math.PI,R=Math.PI/180;
+  const buf=document.createElement('canvas'),bx=buf.getContext('2d');
+  function fitC(){const r=el.getBoundingClientRect(),d=Math.min(devicePixelRatio,2);c.width=Math.max(1,r.width*d);c.height=Math.max(1,r.height*d)}
+  function decode(im){const w=Math.min(2048,im.naturalWidth),h=Math.round(w/2),t=document.createElement('canvas');t.width=w;t.height=h;const x=t.getContext('2d',{willReadFrequently:true});x.drawImage(im,0,0,w,h);return {w,h,px:new Uint32Array(x.getImageData(0,0,w,h).data.buffer)}}
+  function render(){
+    raf=0;if(dead||!pano)return;
+    const cw=c.width,ch=c.height,q=drag?2.2:1.35,bw=Math.max(2,Math.round(cw/q)),bh=Math.max(2,Math.round(ch/q));
+    if(buf.width!==bw||buf.height!==bh){buf.width=bw;buf.height=bh}
+    const out=bx.createImageData(bw,bh),o=new Uint32Array(out.data.buffer),{w,h,px}=pano;
+    const f=(bw/2)/Math.tan(fov*R/2),cp=Math.cos(pitch*R),sp=Math.sin(pitch*R),y0=yaw*R;
+    for(let j=0;j<bh;j++){
+      const y=j-bh/2+.5,a=y*cp,bz=y*sp;let k=j*bw;
+      for(let i=0;i<bw;i++,k++){
+        const x=i-bw/2+.5,dy=a-f*sp,dz=bz+f*cp;
+        let lon=y0+Math.atan2(x,dz),lat=Math.atan2(-dy,Math.sqrt(x*x+dz*dz));
+        let u=((lon/(2*Math.PI)+.5)%1+1)%1,v=.5-lat/Math.PI;
+        o[k]=px[Math.min(h-1,(v*h)|0)*w+Math.min(w-1,(u*w)|0)];
+      }
+    }
+    bx.putImageData(out,0,0);ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';ctx.drawImage(buf,0,0,cw,ch);
+    const fx=(el.clientWidth/2)/Math.tan(fov*R/2);
+    links.querySelectorAll('button').forEach(b=>{const d=norm(+b.dataset.yaw-yaw);const vis=Math.abs(d)<fov/2-4;b.style.display=vis?'':'none';b.style.left=(50+fx*Math.tan(d*R)/el.clientWidth*100)+'%';b.style.top=(72+pitch*0.6)+'%'});
+  }
+  const draw=()=>{if(!raf)raf=requestAnimationFrame(render)};
+  function go(id){
+    const s=T.stops.find(x=>x.id===id)||T.stops[0];cur=s;onNode&&onNode(s.id);
+    links.innerHTML='';
+    for(const t of T.stops){if(t===s)continue;const b=document.createElement('button');b.type='button';b.textContent=t.name;b.dataset.go=t.id;b.dataset.yaw=Math.atan2(t.w[0]-s.w[0],t.w[1]-s.w[1])*D;links.appendChild(b)}
+    const ready=d=>{if(cur!==s||dead)return;pano=d;yaw=s.yaw||0;pitch=-3;fitC();draw()};
+    const hit=cache[s.file];
+    if(hit&&hit.d) ready(hit.d);
+    else{const im=new Image();cache[s.file]={im};im.onload=()=>{cache[s.file].d=decode(im);ready(cache[s.file].d)};im.src=s.file}
+  }
+  links.addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(b.dataset.go)});
+  const zoom=dz=>{fov=Math.max(45,Math.min(110,fov+dz));draw()};
+  el.querySelector('.flatzoom').addEventListener('click',e=>{const b=e.target.closest('button');if(b)zoom(+b.dataset.z*10)});
+  c.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,yaw,pitch,t:performance.now()};vy=0;c.setPointerCapture(e.pointerId);hint.style.opacity=0});
+  c.addEventListener('pointermove',e=>{if(!drag)return;const w=c.getBoundingClientRect().width,k=fov/w;const ny=drag.yaw-(e.clientX-drag.x)*k;const now=performance.now();vy=(ny-yaw)/Math.max(1,now-last)*16;last=now;yaw=ny;pitch=Math.max(-70,Math.min(70,drag.pitch+(e.clientY-drag.y)*k));draw()});
+  const up=()=>{if(!drag)return;drag=null;draw();// a little glide after release
+    const glide=()=>{if(dead||drag||Math.abs(vy)<.02)return;yaw+=vy;vy*=.9;draw();requestAnimationFrame(glide)};requestAnimationFrame(glide)};
+  c.addEventListener('pointerup',up);c.addEventListener('pointercancel',up);
+  c.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.sign(e.deltaY)*5)},{passive:false});
+  el.tabIndex=0;el.addEventListener('keydown',e=>{const m={ArrowLeft:[-8,0],ArrowRight:[8,0],ArrowUp:[0,6],ArrowDown:[0,-6]}[e.key];if(m){yaw+=m[0];pitch=Math.max(-70,Math.min(70,pitch+m[1]));draw()}});
+  const ro=new ResizeObserver(()=>{fitC();draw()});ro.observe(el);
+  go(T.stops[0].id);
+  return {destroy:()=>{dead=true;ro.disconnect();el.innerHTML=''},go,node:()=>cur&&cur.id};
+}
+
+// ---------- unit dialog ----------
+const dlg=document.getElementById('dlg');let viewer=null;
+function unitByNo(no){for(const f of FLOORS){const u=f.units.find(x=>x.no===no);if(u)return [f,u]}return []}
+function openUnit(no){
+  const [f,u]=unitByNo(no);if(!u)return;
+  document.getElementById('dFloor').textContent='Floor '+f.n+(f.note?' · '+f.note:'');
+  document.getElementById('dTitle').textContent='Residence '+u.no;
+  const sp=document.getElementById('dSpec');sp.innerHTML='';
+  for(const [b,s] of [[fmt(u.sf),'square feet'],[String(u.bd).replace(' + ',' + '),'bedrooms'],[u.ba,'baths']]){const li=document.createElement('li');li.innerHTML='<b></b><span></span>';li.querySelector('b').textContent=b;li.querySelector('span').textContent=s;sp.appendChild(li)}
+  const P=PLANS[f.plan],img=document.getElementById('dPlan'),pin=document.getElementById('dPin');
+  img.src=P.img;img.alt='Floor '+f.n+' plan with residence '+u.no+' marked';
+  if(u.pin){pin.hidden=false;pin.style.left=(u.pin[0]/P.w*100)+'%';pin.style.top=(u.pin[1]/P.h*100)+'%'}else pin.hidden=true;
+  const rooms=document.getElementById('dRooms');rooms.innerHTML='';
+  if(viewer){viewer.destroy();viewer=null}
+  document.getElementById('pv').innerHTML='';
+  const T=TOURS[u.tour];document.getElementById('soon').hidden=!!T;
+  if(!dlg.open){dlg.showModal();window.__lenis?.stop()}
+  if(history.replaceState) history.replaceState(null,'','#unit-'+u.no);
+  if(!T) return;
+  const mark=id=>rooms.querySelectorAll('button').forEach(b=>b.setAttribute('aria-current',b.dataset.scene===id));
+  for(const s of T.stops){const b=document.createElement('button');b.type='button';b.textContent=s.name;b.dataset.scene=s.id;rooms.appendChild(b)}
+  playDoll(u,f,T);
+  const pv=document.getElementById('pv');let started=false;
+  const flat=()=>{if(started)return;started=true;viewer=flatTour(pv,T,mark)};
+  const start=()=>{if(started)return;started=true;try{viewer=window.makeTour(pv,T,mark);mark(T.stops[0].id)}catch(err){console.error(err);started=false;pv.innerHTML='';flat()}};
+  if(!HAS_GL) flat();
+  else if(window.makeTour) start();
+  else{addEventListener('psv-ready',start,{once:true});setTimeout(()=>{if(!started)flat()},5000)}
+}
+// ---------- dollhouse intro: the floor as a roof-off model, then a dive into the home, then the 360 ----------
+function dropDoll(){const d=document.querySelector('.dv .doll');if(d){d.querySelector('video')?.pause();d.remove()}}
+function playDoll(u,f,T){
+  dropDoll();
+  if(!u.tour||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const dv=document.querySelector('.dv'),d=document.createElement('div');d.className='doll';
+  d.innerHTML='<video muted playsinline preload="auto"></video><div class="cap"><span></span><b></b></div><button type="button" class="skip">Skip to 360°</button>';
+  const v=d.querySelector('video');v.src='doll/'+u.tour+'.mp4';
+  d.querySelector('.cap span').textContent='Floor '+f.n+' · cutaway';d.querySelector('.cap b').textContent='Residence '+u.no;
+  let gone=false;const end=()=>{if(gone)return;gone=true;d.classList.add('out');setTimeout(()=>d.remove(),950)};
+  d.querySelector('.skip').addEventListener('click',end);
+  v.addEventListener('ended',end);v.addEventListener('error',end);
+  v.addEventListener('timeupdate',()=>{if(v.duration&&v.duration-v.currentTime<0.45)end()});
+  dv.appendChild(d);
+  const p=v.play();if(p&&p.catch)p.catch(end);
+}
+function closeUnit(){dropDoll();if(viewer){viewer.destroy();viewer=null}dlg.close();window.__lenis?.start();if(history.replaceState) history.replaceState(null,'','#residences')}
+document.addEventListener('click',e=>{
+  const u=e.target.closest('.unit');if(u) openUnit(u.dataset.unit);
+  const r=e.target.closest('#dRooms button');if(r&&viewer) viewer.go(r.dataset.scene);
+  if(e.target===dlg) closeUnit();
+});
+document.getElementById('dClose').addEventListener('click',closeUnit);
+dlg.addEventListener('cancel',e=>{e.preventDefault();closeUnit()});
+function openFromHash(){const m=location.hash.match(/^#unit-(\d+)$/);if(m) openUnit(m[1])}
+addEventListener('hashchange',openFromHash);
+
+
+
+// ---------- the walkthrough: film frames + floor story + live tower ----------
+let active=null;
+const walk=(()=>{
+  const N=508,MUL=3,FPS=30,sec=document.getElementById('ascent'),vid=document.getElementById('flyv');
+  const load=document.getElementById('flyload'),bar=document.getElementById('flybar'),hint=document.getElementById('wHint');
+  const kick=document.getElementById('wKicker'),num=document.getElementById('wNum'),title=document.getElementById('wTitle'),sub=document.getElementById('wSub'),cta=document.getElementById('wCta'),panel=document.getElementById('wPanel'),lad=document.getElementById('wLadder');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // camera target height (m) -> film frame, from the flythrough's keyframes
+  const KZ=[[14,0],[27,44],[50,94],[64,129]];
+  const frameAt=z=>{if(z<=KZ[0][0])return KZ[0][1];for(let i=1;i<KZ.length;i++){const [z0,f0]=KZ[i-1],[z1,f1]=KZ[i];if(z<=z1)return f0+(f1-f0)*(z-z0)/(z1-z0)}return KZ[KZ.length-1][1]};
+  const base=n=>n<=6?13.3+(n-4)*3.3:23.2+(n-7)*3.35, fh=n=>n<=6?3.3:3.35;
+  const SEG=[{k:'Street level',num:'',t:'Front Avenue and 3rd',s:'The lobby and its entry court face McEuen Park. Scroll to rise through the tower.',f0:0,f1:2,w:1.2,kind:'intro'},
+    {k:'Levels 2 and 3',num:'',t:'Pool, fitness and the resident lounge',s:'Amenities wrap the podium above the street.',f0:2,f1:frameAt(base(4)),w:.9,kind:'amen'}];
+  for(let n=4;n<=18;n++) SEG.push({k:n<=6?'Podium residences':n<=15?'Tower residences':'Penthouse levels',num:String(n),floor:n,f0:frameAt(base(n)),f1:frameAt(base(n)+fh(n)),w:1,kind:'floor'});
+  SEG.push({k:'Rooftop',num:'',t:'Beneath the floating canopy',s:'A private roof terrace crowns the tower, 18 stories above Front Avenue.',f0:frameAt(base(18)+fh(18)),f1:136,w:1,kind:'roof'});
+  SEG.push({k:'The view',num:'',t:"Lake Coeur d'Alene and Tubbs Hill",s:'McEuen Park below, the lake and the trails of Tubbs Hill beyond.',f0:136,f1:169,w:1.7,kind:'view'});
+  const W=SEG.reduce((a,b)=>a+b.w,0);let acc=0;for(const g of SEG){g.p0=acc/W;acc+=g.w;g.p1=acc/W}
+  const VH_PER=reduce?60:78;sec.style.height=(W*VH_PER+100)+'vh';
+  // the film: one video, downloaded whole so every seek is instant
+  let ready=false;
+  (async()=>{
+    try{
+      const r=await fetch('ascent.mp4?v=f8');const total=+r.headers.get('content-length')||14057055;
+      const rd=r.body.getReader();const parts=[];let got=0;
+      for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;load.textContent=`Loading the walkthrough… ${Math.min(99,Math.round(got/total*100))}%`}
+      vid.src=URL.createObjectURL(new Blob(parts,{type:'video/mp4'}));
+    }catch(e){vid.src='ascent.mp4'}
+    vid.addEventListener('loadeddata',()=>{ready=true;load.remove();vid.pause();want=-1;paint(true)},{once:true});
+    vid.load();
+  })();
+  let P=0,segI=-1,want=-1;
+  function seekTo(f){
+    if(!ready)return;
+    const t=Math.min(vid.duration-0.001,(f+0.5)/FPS);
+    if(Math.abs(t-want)<0.5/FPS&&!vid.seeking)return;
+    want=t;if(!vid.seeking) vid.currentTime=t;
+  }
+  vid.addEventListener('seeked',()=>{if(Math.abs(vid.currentTime-want)>0.5/FPS) vid.currentTime=want});
+  function paint(force){
+    const g=SEG.find(x=>P>=x.p0&&P<=x.p1)||SEG[SEG.length-1];
+    const t=(P-g.p0)/Math.max(1e-6,g.p1-g.p0);
+    const f=Math.max(0,Math.min(N-1,(g.f0+(g.f1-g.f0)*t)*MUL));
+    seekTo(f);
+    bar.style.width=(P*100)+'%';
+    hint.style.opacity=P<0.01?1:0;
+    const gi=SEG.indexOf(g);if(gi!==segI){segI=gi;show(g)}
+  }
+  // story text + residences for the current segment
+  function show(g){
+    const F=g.floor?FLOORS.find(x=>x.n===g.floor):null;
+    kick.textContent=g.k;
+    if(g.kind==='floor'){
+      title.textContent=F&&F.units.length?`${F.units.length} residences · ${fmt(Math.min(...F.units.map(u=>u.sf)))}–${fmt(Math.max(...F.units.map(u=>u.sf)))} sq ft`:'Plans to be released';
+      sub.textContent=F&&F.note?F.note:(g.floor<=6?'Garden terraces over the podium.':g.floor>=16?'Wraparound terraces and the best views in the building.':'Corner terraces and floor-to-ceiling glass.');
+    }else{title.textContent=g.t;sub.textContent=g.s}
+    active=g.floor||null;
+    window.__hlKey=g.kind==='floor'?String(g.floor):g.kind==='amen'?'amen':null;
+    const old=num.textContent;num.textContent=g.num;
+    if(window.gsap&&!reduce&&old!==g.num){gsap.fromTo(num,{yPercent:(+g.num||0)>=(+old||0)?100:-100,opacity:0},{yPercent:0,opacity:1,duration:.45,ease:'power3.out'})}
+    cta.innerHTML='';
+    if(g.kind==='view'){cta.innerHTML='<a class="btn" href="#contact">Book a private showing</a><a class="btn ghost" href="#residences" style="margin-left:0">Browse every residence</a>'}
+    refreshPanel(g);
+    lad.querySelectorAll('button').forEach(b=>b.classList.toggle('on',+b.dataset.f===g.floor));
+  }
+  function refreshPanel(g){
+    g=g||SEG[Math.max(0,segI)];panel.innerHTML='';
+    if(g.kind==='floor'){
+      const F=FLOORS.find(x=>x.n===g.floor);
+      if(F&&F.units.length) F.units.forEach(u=>panel.appendChild(unitBtn(u)));
+      else{const d=document.createElement('div');d.className='note';d.textContent=F?F.note:'';panel.appendChild(d)}
+    }else if(g.kind==='amen'){
+      panel.innerHTML='<ul><li>Indoor pool and lounge terrace</li><li>Fitness center</li><li>Golf simulator</li><li>Resident lounge and clubhouse kitchen</li><li>120-stall private garage</li></ul>';
+    }else if(g.kind==='intro'){
+      const d=document.createElement('div');d.className='note';d.textContent='60 residences on floors 4 to 18. Pick any home as it passes to open its floor plan and 360° tour.';panel.appendChild(d);
+    }
+    if(window.gsap&&!reduce) gsap.fromTo(panel.children,{x:24,opacity:0},{x:0,opacity:1,duration:.4,stagger:.05,ease:'power2.out'});
+  }
+  // floor ladder
+  lad.innerHTML=SEG.filter(g=>g.kind==='floor').map(g=>`<button type="button" data-f="${g.floor}" aria-label="Floor ${g.floor}">${g.floor}</button>`).join('');
+  const goTo=p=>{const y=sec.offsetTop+(sec.offsetHeight-innerHeight)*p+2;window.__lenis?window.__lenis.scrollTo(y,{duration:1.4}):scrollTo({top:y,behavior:'smooth'})};
+  lad.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const g=SEG.find(x=>x.floor===+b.dataset.f);goTo((g.p0+g.p1)/2)});
+  // scroll -> progress (GSAP ScrollTrigger + Lenis when loaded; plain scroll otherwise)
+  const raw=()=>{const r=sec.getBoundingClientRect(),span=sec.offsetHeight-innerHeight;return Math.min(1,Math.max(0,-r.top/Math.max(span,1)))};
+  let target=0;
+  if(window.gsap&&window.ScrollTrigger){
+    gsap.registerPlugin(ScrollTrigger);
+    if(window.Lenis&&!reduce){const lenis=new Lenis({lerp:.075,wheelMultiplier:.85,touchMultiplier:1.2,smoothWheel:true});window.__lenis=lenis;lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}
+    ScrollTrigger.create({trigger:sec,start:'top top',end:'bottom bottom',onUpdate:self=>{target=self.progress}});
+  }else{addEventListener('scroll',()=>{target=raw()},{passive:true})}
+  // one render loop: ease the film toward the scroll position every frame
+  let lastT=performance.now();
+  (function loop(now){
+    const dt=Math.min(.05,(now-lastT)/1000);lastT=now;
+    const k=reduce?1:1-Math.exp(-dt*9);
+    const d=target-P;
+    if(Math.abs(d)>1e-5){P+=d*k;paint(false)}
+    requestAnimationFrame(loop);
+  })(lastT);
+  P=target=raw();paint(true);
+  return {refreshPanel:()=>{if(segI>=0)refreshPanel(SEG[segI]);else paint(true)}};
+})();
+
+// ---------- floor highlight: a per-pixel floor mask rendered in Blender, packed under the film in the same video ----------
+(()=>{
+  const stage=document.querySelector('.wstage'),cv=document.getElementById('flyhl'),vid=document.getElementById('flyv'),ctx=cv.getContext('2d');
+  const VW=1280,VH=720,MW=640,MH=360,STEP=15;
+  const code=k=>k==='amen'?1:(+k)-2;
+  // read the mask strip into a small canvas whenever a new frame is shown
+  const src=document.createElement('canvas');src.width=MW;src.height=MH;const sx=src.getContext('2d',{willReadFrequently:true});
+  let px=null,stamp=0;const cache={};
+  let FR=0,G=null;fetch('floorgeo.json').then(r=>r.json()).then(j=>{G=j;stamp++}).catch(()=>{});
+  function grab(t){if(vid.readyState<2)return;FR=Math.max(0,Math.round((t??vid.currentTime)*30-0.5));try{sx.drawImage(vid,0,VH,MW,MH,0,0,MW,MH);px=sx.getImageData(0,0,MW,MH).data;stamp++}catch(e){}}
+  if('requestVideoFrameCallback' in HTMLVideoElement.prototype){const on=(n,md)=>{grab(md&&md.mediaTime);vid.requestVideoFrameCallback(on)};vid.requestVideoFrameCallback(on)}
+  vid.addEventListener('seeked',()=>grab());vid.addEventListener('loadeddata',()=>grab());
+  // one tinted layer per floor, rebuilt only when the frame changes
+  // trace the floor as a clean band: for every column find its top and bottom edge, then smooth both lines
+  function layer(k){
+    let L=cache[k];if(!L)L=cache[k]={at:-1,segs:[],box:null};
+    if(L.at===stamp||!px)return L;
+    const want=code(k)*STEP,top=new Float32Array(MW).fill(-1),bot=new Float32Array(MW).fill(-1);
+    for(let x=0;x<MW;x++){
+      let t=-1,b=-1,run=0;
+      for(let y=0;y<MH;y++){
+        if(Math.abs(px[(y*MW+x)*4]-want)<=6){run++;if(run===2){if(t<0)t=y-1;}if(run>=2)b=y}else run=0;
+      }
+      if(t>=0&&b-t>=2){top[x]=t;bot[x]=b+1}
+    }
+    // split into runs of columns, bridging gaps of a few columns (trees, mullions)
+    const segs=[];let x=0;
+    while(x<MW){
+      while(x<MW&&top[x]<0)x++;if(x>=MW)break;
+      let x0=x,last=x;
+      while(x<MW&&(top[x]>=0||x-last<=6)){if(top[x]>=0)last=x;x++}
+      if(last-x0>=10){
+        const n=last-x0+1,T=new Float32Array(n),B=new Float32Array(n);
+        for(let i=0;i<n;i++){const xi=x0+i;if(top[xi]>=0){T[i]=top[xi];B[i]=bot[xi]}else{T[i]=-1;B[i]=-1}}
+        // fill bridged gaps by interpolation
+        for(const A of [T,B]){let i=0;while(i<n){if(A[i]>=0){i++;continue}let j=i;while(j<n&&A[j]<0)j++;const l=A[i-1],r=A[j]>=0?A[j]:l;for(let q=i;q<j;q++)A[q]=l+(r-l)*(q-i+1)/(j-i+1);i=j}}
+        // median then moving average
+        const med=(A,r)=>{const o=new Float32Array(A.length),w=[];for(let i=0;i<A.length;i++){w.length=0;for(let q=Math.max(0,i-r);q<=Math.min(A.length-1,i+r);q++)w.push(A[q]);w.sort((a,b)=>a-b);o[i]=w[w.length>>1]}return o};
+        const avg=(A,r)=>{const o=new Float32Array(A.length);for(let i=0;i<A.length;i++){let s=0,c=0;for(let q=Math.max(0,i-r);q<=Math.min(A.length-1,i+r);q++){s+=A[q];c++}o[i]=s/c}return o};
+        segs.push({x0,T:avg(med(T,3),3),B:avg(med(B,3),3)});
+      }
+    }
+    L.segs=segs;L.at=stamp;
+    let bx=null;for(const g of segs){const i=g.T.length-1;if(!bx||g.x0+i>bx[0])bx=[g.x0+i,g.T[i]]}
+    L.box=bx;return L;
+  }
+  // tower floors: the floor's walls projected from the Blender camera, so the outline is straight and runs behind trees
+  function geoFaces(k){
+    const c=G&&G.cam[Math.min(G.cam.length-1,FR)],f=G&&G.fl[k];if(!c||!f)return null;
+    const F=c[12]/36*VW,t=[c[3],c[7],c[11]],[z0,z1,P]=f,out=[];
+    const pr=(x,y,z)=>{const d=[x-t[0],y-t[1],z-t[2]];const cx=c[0]*d[0]+c[4]*d[1]+c[8]*d[2],cy=c[1]*d[0]+c[5]*d[1]+c[9]*d[2],cz=c[2]*d[0]+c[6]*d[1]+c[10]*d[2];return cz>-0.2?null:[VW/2+F*cx/-cz,VH/2-F*cy/-cz]};
+    for(let j=0;j<P.length;j++){const a=P[j],b=P[(j+1)%P.length],nx=b[1]-a[1],ny=a[0]-b[0];if(nx*(t[0]-a[0])+ny*(t[1]-a[1])<=0)continue;
+      const q=[pr(a[0],a[1],z0),pr(b[0],b[1],z0),pr(b[0],b[1],z1),pr(a[0],a[1],z1)];if(q.every(Boolean))out.push(q)}
+    return out;
+  }
+  function bandPath(g){
+    const p=new Path2D(),n=g.T.length;p.moveTo(g.x0,g.T[0]);
+    for(let i=1;i<n;i++)p.lineTo(g.x0+i,g.T[i]);
+    for(let i=n-1;i>=0;i--)p.lineTo(g.x0+i,g.B[i]);
+    p.closePath();return p;
+  }
+  function edgePath(g){
+    const p=new Path2D(),n=g.T.length;
+    p.moveTo(g.x0,g.T[0]);for(let i=1;i<n;i++)p.lineTo(g.x0+i,g.T[i]);
+    p.moveTo(g.x0,g.B[0]);for(let i=1;i<n;i++)p.lineTo(g.x0+i,g.B[i]);
+    return p;
+  }
+  // size the film so its top 720 rows cover the stage, like object-fit: cover
+  let s=1,ox=0,oy=0,dpr=1;
+  function fit(){
+    const W=stage.clientWidth,H=stage.clientHeight;const cover=Math.max(W/VW,H/VH),contain=Math.min(W/VW,H/VH);s=W<760?Math.max(contain,cover*0.68):contain*0.78;const cx=W>=1100?(W-360)/2:W/2;ox=Math.max(8,Math.min(W-VW*s-8,cx-VW*s/2));oy=(H-VH*s)/2;
+    Object.assign(vid.style,{width:VW*s+'px',height:VH*1.5*s+'px',left:ox+'px',top:oy+'px'});
+    dpr=Math.min(2,devicePixelRatio||1);cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);
+  }
+  addEventListener('resize',fit);fit();new ResizeObserver(fit).observe(stage);
+  {const fc=document.getElementById('flyfill'),fx=fc.getContext('2d');setInterval(()=>{if(vid.readyState>=2){try{fx.drawImage(vid,0,0,VW,VH,0,0,64,36)}catch(e){}}},120)}
+  const alpha={};let lastT=performance.now(),drawn='';
+  (function loop(now){
+    const dt=Math.min(.05,(now-lastT)/1000);lastT=now;
+    const key=window.__hlKey||null;if(key&&!(key in alpha))alpha[key]=0;
+    for(const k in alpha){alpha[k]+=((k===key?1:0)-alpha[k])*(1-Math.exp(-dt*(k===key?22:24)));if(alpha[k]<.01&&k!==key)delete alpha[k]}
+    const sig=stamp+'|'+Object.entries(alpha).map(([k,a])=>k+a.toFixed(2)).join(',')+'|'+cv.width;
+    if(sig!==drawn){
+      drawn=sig;ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,cv.width,cv.height);
+      if(px){
+        const k2=2*s*dpr;ctx.setTransform(k2,0,0,k2,ox*dpr,oy*dpr);ctx.imageSmoothingEnabled=true;
+        for(const k in alpha){
+          const A=alpha[k];if(A<.01)continue;const L=layer(k);
+          if(+k>=7&&G){
+            const fs=geoFaces(k);
+            if(fs&&fs.length){
+              ctx.save();ctx.setTransform(s*dpr,0,0,s*dpr,ox*dpr,oy*dpr);ctx.lineJoin='miter';const lw=1/s;
+              for(const q of fs){
+                const gr=ctx.createLinearGradient(0,Math.min(q[2][1],q[3][1]),0,Math.max(q[0][1],q[1][1]));
+                gr.addColorStop(0,`rgba(255,214,150,${.30*A})`);gr.addColorStop(.5,`rgba(255,206,140,${.22*A})`);gr.addColorStop(1,`rgba(255,214,150,${.30*A})`);
+                ctx.globalCompositeOperation='screen';ctx.fillStyle=gr;ctx.beginPath();ctx.moveTo(...q[0]);for(let m=1;m<4;m++)ctx.lineTo(...q[m]);ctx.closePath();ctx.fill();
+              }
+              if(k===window.__hlKey){
+                const line=(w,col,blur)=>{ctx.shadowBlur=blur;ctx.shadowColor=`rgba(255,190,110,${.7*A})`;ctx.strokeStyle=col;ctx.lineWidth=w*lw;ctx.beginPath();
+                  for(const q of fs){ctx.moveTo(...q[0]);ctx.lineTo(...q[1]);ctx.moveTo(...q[3]);ctx.lineTo(...q[2])}ctx.stroke();
+                  ctx.shadowBlur=0;ctx.lineWidth=w*.7*lw;ctx.beginPath();for(const q of fs){ctx.moveTo(...q[0]);ctx.lineTo(...q[3]);ctx.moveTo(...q[1]);ctx.lineTo(...q[2])}ctx.stroke()};
+                ctx.globalCompositeOperation='lighter';line(1.6,`rgba(255,236,196,${A})`,3*dpr);
+                ctx.globalCompositeOperation='source-over';line(1,`rgba(255,246,222,${A})`,0);
+              }
+              ctx.restore();
+              const pts=fs.flatMap(q=>[q[2],q[3]]),r=pts.reduce((a,b)=>b[0]>a[0]?b:a);L.box=[r[0]/2,r[1]/2];
+            }
+          }else{
+          ctx.save();ctx.lineJoin='round';ctx.lineCap='round';
+          const lw=1/(2*s);
+          for(const g of L.segs){
+            const band=bandPath(g),edge=edgePath(g),ys=Math.min(...g.T),ye=Math.max(...g.B);
+            const gr=ctx.createLinearGradient(0,ys,0,ye);
+            gr.addColorStop(0,`rgba(255,214,150,${.30*A})`);gr.addColorStop(.5,`rgba(255,206,140,${.22*A})`);gr.addColorStop(1,`rgba(255,214,150,${.30*A})`);
+            ctx.globalCompositeOperation='screen';ctx.fillStyle=gr;ctx.fill(band);
+            if(k!==window.__hlKey)continue;
+            ctx.globalCompositeOperation='lighter';
+            ctx.shadowColor=`rgba(255,190,110,${.7*A})`;ctx.shadowBlur=3*dpr;ctx.strokeStyle=`rgba(255,236,196,${A})`;ctx.lineWidth=1.6*lw;ctx.stroke(edge);
+            ctx.shadowBlur=0;ctx.globalCompositeOperation='source-over';ctx.strokeStyle=`rgba(255,246,222,${A})`;ctx.lineWidth=1*lw;ctx.stroke(edge);
+            ctx.strokeStyle=`rgba(255,236,196,${.8*A})`;ctx.lineWidth=1*lw;const n=g.T.length-1;
+            ctx.beginPath();ctx.moveTo(g.x0,g.T[0]);ctx.lineTo(g.x0,g.B[0]);ctx.moveTo(g.x0+n,g.T[n]);ctx.lineTo(g.x0+n,g.B[n]);ctx.stroke();
+          }
+          ctx.restore();
+          }
+          if(L.box&&A>.05){
+            ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=A;
+            const u=dpr,x=(ox+L.box[0]*2*s)*dpr+10*u,y=(oy+L.box[1]*2*s)*dpr+4*u,lab=k==='amen'?'Levels 2–3':'Level '+k;
+            ctx.font=`600 ${12*u}px Inter,system-ui,sans-serif`;const tw=ctx.measureText(lab).width;
+            const pr=document.getElementById('wPanel'),cr=cv.getBoundingClientRect();let lim=cv.width;
+            if(pr&&pr.offsetParent){const b=pr.getBoundingClientRect();if(y/u+cr.top>b.top-12&&y/u+cr.top<b.bottom+12)lim=(b.left-cr.left)*u-8*u}
+            if(x+tw+20*u<lim){ctx.fillStyle='rgba(12,16,22,.72)';ctx.fillRect(x,y-11*u,tw+16*u,22*u);ctx.fillStyle='#e9d3a6';ctx.fillRect(x,y-11*u,2*u,22*u);ctx.fillStyle='#fff';ctx.textBaseline='middle';ctx.fillText(lab,x+9*u,y)}
+            ctx.restore();
+          }
+        }
+      }
+    }
+    requestAnimationFrame(loop);
+  })(lastT);
+})();
+
+// ---------- live x-ray tower ----------
+const cv=document.getElementById('tower');
+if(!HAS_GL||!window.THREE){const wx=cv.closest('.wx');if(wx)wx.hidden=true}
+if(window.THREE&&HAS_GL){
+  const R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,2));
+  const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(30,1,1,2000);
+  S.add(new THREE.HemisphereLight(0xdfe6f2,0x2a2520,0.95));
+  const sun=new THREE.DirectionalLight(0xffe2bf,0.8);sun.position.set(-80,120,60);S.add(sun);
+  const M=(c,o={})=>new THREE.MeshStandardMaterial(Object.assign({color:c,roughness:.7,metalness:0},o));
+  const mPanel=M(0xd8cfc4,{transparent:true,opacity:.55}),mDark=M(0x1d1f22,{roughness:.4,metalness:.5}),mGlass=M(0x2b3946,{roughness:.15,metalness:.6,transparent:true,opacity:.5});
+  const box=(w,h,d,m,x,y,z)=>{const g=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);g.position.set(x,y,z);S.add(g);return g};
+  const P={x0:-20,x1:20,z0:-16,z1:16},T={x0:-14,x1:12,z0:-14,z1:10};
+  const FL=[];FL.push([1,0,5.5,P],[2,5.5,4.5,P],[3,10,3.3,P]);
+  for(let n=4;n<=6;n++) FL.push([n,13.3+(n-4)*3.3,3.3,P]);
+  for(let n=7;n<=18;n++) FL.push([n,23.2+(n-7)*3.35,3.35,T]);
+  const floorMeshes={};
+  for(const [n,y,h,f] of FL){
+    const w=f.x1-f.x0,d=f.z1-f.z0,cx=(f.x0+f.x1)/2,cz=(f.z0+f.z1)/2;
+    box(w+0.2,0.4,d+0.2,mPanel,cx,y+0.2,cz);
+    floorMeshes[n]=box(w-0.6,h-0.4,d-0.6,mGlass.clone(),cx,y+0.4+(h-0.4)/2,cz);
+    if(n>=15) box(w+4.8,0.3,d+4.8,mPanel,cx,y+0.2,cz);
+  }
+  box(32,0.4,30,mDark,-1,67.6,-2.5);
+  let curY=20,ang=-0.9,last=performance.now();
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function size(){const r=cv.getBoundingClientRect();if(!r.width)return;R.setSize(r.width,r.height,false);C.aspect=r.width/Math.max(r.height,1);C.updateProjectionMatrix()}
+  new ResizeObserver(size).observe(cv);size();
+  function frame(t){
+    const dt=Math.min((t-last)/1000,0.05);last=t;
+    const row=active?FL.find(r=>r[0]===active):null;
+    const ty=row?row[1]+row[2]/2:34;
+    curY+=(ty-curY)*(reduce?1:Math.min(1,dt*4));
+    if(!reduce) ang+=dt*0.12;
+    C.position.set(Math.cos(ang)*150,curY+30,Math.sin(ang)*150);C.lookAt(-1,34,-2);
+    for(const [n] of FL){const m=floorMeshes[n].material;const on=n===active;
+      m.emissive.setHex(on?0xa8823f:0x000000);m.emissiveIntensity=on?1.1:0;m.opacity=on?0.95:0.45;m.color.setHex(on?0x8a6a33:0x2b3946)}
+    R.render(S,C);requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+}
+}
+</script>
+</body>
+</html>
