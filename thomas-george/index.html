@@ -75,7 +75,7 @@ button{font:inherit}
     <small>116 S 3rd Street · Coeur d'Alene, Idaho</small>
     <h1>The Thomas George</h1>
     <p>Sixty private residences above McEuen Park, steps from the lake and Tubbs Hill. Rise through the tower floor by floor and walk each home in 360°.</p>
-    <a class="btn" href="#residences">Explore the residences</a><a class="btn ghost" href="#contact">Book a showing</a>
+    <a class="btn" href="#residences">Explore the residences</a><a class="btn ghost" href="#contact">Get in touch</a>
   </div>
 </section>
 <section class="facts" aria-label="Building facts">
@@ -224,8 +224,8 @@ footer{padding:24px max(5vw,16px);font-size:13px;color:var(--mute);background:va
 </div></section>
 
 <section class="band ct" id="contact"><div class="wrap cols">
-  <div><h2>Arrange a private showing</h2><p>Tour the sales office at 116 S 3rd Street, or ask for current availability, pricing and the floor plans for levels 15 and 16.</p></div>
-  <div class="card"><b>Hayden Anderl</b><span>Coldwell Banker Schneidmiller Realty</span><span>208-964-0234</span><a href="tel:+12089640234">Call</a><span>hayden@cbinw.com</span><a href="mailto:hayden@cbinw.com">Email</a></div>
+  <div><h2>Want a site like this?</h2><p>This is a concept by Project10k. For a sales site, renders or 360° tours for your building, get in touch. For the Thomas George itself, contact the building's sales office.</p></div>
+  <div class="card"><b>Project10k</b><span>Sales sites, renders and 360° tours for new buildings</span><span>info@project10k.dev</span><a href="mailto:info@project10k.dev">Email</a><a href="/contact.html">Contact form</a></div>
 </div></section>
 <footer>Renderings and 360° tours are artist's illustrations, virtually staged; furnishings, finishes and views may vary. Square footage and room counts are taken from published floor plans; confirm with the sales office.<br>Concept site designed and built by <a href="/">Project10k</a> on its own initiative. Not affiliated with or endorsed by the Thomas George, Front Row Properties or Coldwell Banker Schneidmiller Realty.</footer>
 
@@ -537,7 +537,7 @@ const walk=(()=>{
     const old=num.textContent;num.textContent=g.num;
     if(window.gsap&&!reduce&&old!==g.num){gsap.fromTo(num,{yPercent:(+g.num||0)>=(+old||0)?100:-100,opacity:0},{yPercent:0,opacity:1,duration:.45,ease:'power3.out'})}
     cta.innerHTML='';
-    if(g.kind==='view'){cta.innerHTML='<a class="btn" href="#contact">Book a private showing</a><a class="btn ghost" href="#residences" style="margin-left:0">Browse every residence</a>'}
+    if(g.kind==='view'){cta.innerHTML='<a class="btn" href="#contact">Get in touch</a><a class="btn ghost" href="#residences" style="margin-left:0">Browse every residence</a>'}
     refreshPanel(g);
     lad.querySelectorAll('button').forEach(b=>b.classList.toggle('on',+b.dataset.f===g.floor));
   }
