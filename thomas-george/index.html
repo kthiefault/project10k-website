@@ -179,16 +179,9 @@ dialog::backdrop{background:rgba(8,10,12,.72)}
 .di .note{font-size:12.5px;color:var(--mute);margin:0}
 @media(max-width:860px){.dl{grid-template-columns:minmax(0,1fr);overflow:auto}.dv{min-height:52vh}}
 
-.dv .doll{position:absolute;inset:0;z-index:5;background:#0b0e13;transition:opacity .9s ease}
-.dv .doll video{width:100%;height:100%;object-fit:cover;display:block}
-.dv .doll.out{opacity:0;pointer-events:none}
-.dv .doll .cap{position:absolute;left:16px;bottom:14px;color:#fff;font-size:13px;letter-spacing:.02em;text-shadow:0 1px 6px rgba(0,0,0,.7)}
-.dv .doll .cap b{display:block;font-family:var(--wide);font-weight:500;font-size:24px;letter-spacing:0}
-.dv .doll .skip{position:absolute;right:14px;bottom:14px;background:rgba(12,16,22,.66);color:#fff;border:1px solid rgba(255,255,255,.3);padding:8px 14px;font:500 13px var(--wide);cursor:pointer}
-.dv .doll .skip:hover{border-color:var(--brass)}
 dialog .di h3{font-size:38px}
 dialog .spec b{font-family:var(--wide);font-weight:400;font-stretch:112%}
-.tbd b,.dv .doll .cap b{font-family:var(--wide)!important;font-weight:400!important}
+.tbd b{font-family:var(--wide)!important;font-weight:400!important}
 </style>
 </head>
 <body>
@@ -467,7 +460,6 @@ function openUnit(no){
   if(!T) return;
   const mark=id=>rooms.querySelectorAll('button').forEach(b=>b.setAttribute('aria-current',b.dataset.scene===id));
   for(const s of T.stops){const b=document.createElement('button');b.type='button';b.textContent=s.name;b.dataset.scene=s.id;rooms.appendChild(b)}
-  playDoll(u,f,T);
   const pv=document.getElementById('pv');let started=false;
   const flat=()=>{if(started)return;started=true;viewer=flatTour(pv,T,mark)};
   const start=()=>{if(started)return;started=true;try{viewer=window.makeTour(pv,T,mark);mark(T.stops[0].id)}catch(err){console.error(err);started=false;pv.innerHTML='';flat()}};
@@ -475,23 +467,7 @@ function openUnit(no){
   else if(window.makeTour) start();
   else{addEventListener('psv-ready',start,{once:true});setTimeout(()=>{if(!started)flat()},5000)}
 }
-// ---------- dollhouse intro: the floor as a roof-off model, then a dive into the home, then the 360 ----------
-function dropDoll(){const d=document.querySelector('.dv .doll');if(d){d.querySelector('video')?.pause();d.remove()}}
-function playDoll(u,f,T){
-  dropDoll();
-  if(!u.tour||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  const dv=document.querySelector('.dv'),d=document.createElement('div');d.className='doll';
-  d.innerHTML='<video muted playsinline preload="auto"></video><div class="cap"><span></span><b></b></div><button type="button" class="skip">Skip to 360°</button>';
-  const v=d.querySelector('video');v.src='doll/'+u.tour+'.mp4';
-  d.querySelector('.cap span').textContent='Level '+f.n+' cutaway';d.querySelector('.cap b').textContent='Residence '+u.no;
-  let gone=false;const end=()=>{if(gone)return;gone=true;d.classList.add('out');setTimeout(()=>d.remove(),950)};
-  d.querySelector('.skip').addEventListener('click',end);
-  v.addEventListener('ended',end);v.addEventListener('error',end);
-  v.addEventListener('timeupdate',()=>{if(v.duration&&v.duration-v.currentTime<0.45)end()});
-  dv.appendChild(d);
-  const p=v.play();if(p&&p.catch)p.catch(end);
-}
-function closeUnit(){dropDoll();if(viewer){viewer.destroy();viewer=null}dlg.close();document.documentElement.style.overflow='';if(history.replaceState) history.replaceState(null,'','#floors')}
+function closeUnit(){if(viewer){viewer.destroy();viewer=null}dlg.close();document.documentElement.style.overflow='';if(history.replaceState) history.replaceState(null,'','#floors')}
 document.addEventListener('click',e=>{
   const u=e.target.closest('.unit');if(u) openUnit(u.dataset.unit);
   const r=e.target.closest('#dRooms button');if(r&&viewer) viewer.go(r.dataset.scene);
