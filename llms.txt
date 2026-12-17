@@ -29,11 +29,9 @@ Every page on https://project10k.dev has a plain markdown copy at the same addre
 
 ## Optional
 
-Portfolio demos for fictional brands (Ashford & Vale CPA, Salt & Ember), made to show Project10k’s work, plus commercial 3D render work.
+Portfolio demos for fictional brands (Ashford & Vale CPA, Salt & Ember), made to show Project10k’s work.
 
 - [Workflow content pack](https://project10k.dev/workflow-content-pack.html.md): Content pack by Project10k for Workflow, a business operating system design firm in Coeur d'Alene, Idaho: social posts, a reel storyboard, a founder post, an SEO article plan, AIEO answers, an interactive profit-leak tool and an email.
-- [Commercial Renders](https://project10k.dev/commercial-renders.html.md): Photoreal exterior and interior renders, aerial site context, 360° tours and scroll flythroughs for developers, brokers and architects.
-- [The Thomas George concept site](https://project10k.dev/thomas-george/): Self-initiated 3D sales-site concept for a real 18-story Coeur d’Alene condo tower: photoreal renders, a floor-by-floor residence picker, floor plans and 360° tours. Not affiliated with the building or its developer.
 - [Ashford & Vale CPA demo site](https://project10k.dev/ashford-vale.html.md): Demo website by Project10k for a fictional advanced CPA firm: tax planning, outsourced CFO, entity structuring and a consultation form.
 - [Ashford & Vale CPA content pack](https://project10k.dev/ashford-vale-content-pack.html.md): Example content pack for a CPA firm: tax-tip social posts, a reel storyboard, an SEO article plan, AIEO answers and a year-end newsletter.
 - [Salt & Ember demo site](https://project10k.dev/salt-and-ember.html.md): Demo website by Project10k for a fictional wood-fired restaurant: menu with tabs, story, private dining and a reservation form.

@@ -10,16 +10,9 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === "/api/lead") return handleLead(request, env);
-    // Old Halden demo pages now point to the Commercial Renders page.
+    // Old Halden demo pages now point to the portfolio.
     if (url.pathname.startsWith("/halden")) {
-      return Response.redirect(`${url.origin}/commercial-renders.html`, 301);
-    }
-    if (url.pathname === "/thomas-george") {
-      return Response.redirect(`${url.origin}/thomas-george/`, 301);
-    }
-    if (url.pathname === "/thomas-george/") {
-      url.pathname = "/thomas-george/index.html";
-      return env.ASSETS.fetch(new Request(url, request));
+      return Response.redirect(`${url.origin}/portfolio.html`, 301);
     }
     if (url.pathname === "/") {
       url.pathname = "/index.html";

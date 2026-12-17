@@ -4,20 +4,6 @@ PORTFOLIO
 
 Campaigns, content and search work built for brands that want to be seen, found and cited.
 
-## Commercial Renders
-
-PHOTOREAL · 360° · FLYTHROUGH 3D
-
-[VIEW RENDERS ↗](https://project10k.dev/commercial-renders.html) [START A PROJECT ↗](https://project10k.dev/contact.html)
-
-## The Thomas George
-
-CONDO TOWER · 3D SALES SITE CONCEPT
-
-Self-initiated concept. Not affiliated with the building or its developer.
-
-[VIEW CONCEPT SITE ↗](https://project10k.dev/thomas-george/) [RENDERS ↗](https://project10k.dev/commercial-renders.html)
-
 ## Ashford & Vale CPA
 
 CPA FIRM · SITE + CONTENT DEMO

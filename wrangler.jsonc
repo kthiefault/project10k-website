@@ -10,7 +10,7 @@
     "binding": "ASSETS",
     "html_handling": "none",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/", "/api/*", "/halden*", "/thomas-george", "/thomas-george/"]
+    "run_worker_first": ["/", "/api/*", "/halden*"]
   },
   // Contact-form email. Sends only to addresses verified in Email Routing.
   // The inbox is the LEAD_INBOX variable, set in the Cloudflare dashboard
