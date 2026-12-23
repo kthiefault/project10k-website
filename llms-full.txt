@@ -54,17 +54,39 @@ Maintenance & Growth
 
 Ongoing publishing, performance tracking and refreshes that keep your content compounding over time.
 
+## What Is AI Engine Optimization?
+
+People now ask ChatGPT, Gemini and Perplexity questions they used to type into Google. AI Engine Optimization (AIEO) makes your business easy for those tools to find, understand and cite, so your name can be part of the answer.
+
+- **On Google: a list of links.** SEO helps your page rank higher, so more people click it.
+- **In an AI answer: a short reply.** AIEO helps you become one of the few names the answer mentions.
+
+### How we do it
+
+- **Answer real questions:** We find out what your customers ask before they buy, then publish clear, specific answers.
+- **Keep your facts straight:** Your services, hours, prices and contact details match on your site, your Google profile and everywhere else.
+- **Build pages machines can read:** Fast, well-structured pages that search engines and AI crawlers can open and understand.
+- **Check the answers:** Each month we ask the major AI assistants your customers’ questions and track whether you come up.
+
+### Common questions
+
+**Does AIEO replace SEO?** No, it builds on it. AI tools rely on the same clear, credible, easy-to-crawl pages that search engines do, so good SEO comes first.
+
+**Is this the same as AEO or GEO?** Yes. Answer engine optimization (AEO) and generative engine optimization (GEO) are other names for the same goal: being part of the answer.
+
+**Can you guarantee AI will mention my business?** No, and nobody can. Each assistant picks its own sources, and new pages can take weeks or months to be picked up. We improve your odds and show you what changes.
+
+[READ THE FULL GUIDE](https://project10k.dev/what-is-aieo.html) [SEE OUR SERVICES](https://project10k.dev/services.html)
+
 ## Our Portfolio
 
 [Workflow](https://build-workflow.com)
 
 WEB APP DEC 2026
 
-Finance Management System
+[Ellery Kowal LLP](https://project10k.dev/ellery-kowal.html)
 
-WEB APP MAY 2026
-
-Project image
+LAW FIRM DEMO
 
 Finance Management System
 
@@ -189,6 +211,14 @@ PORTFOLIO
 # Work That Drives Growth.
 
 Campaigns, content and search work built for brands that want to be seen, found and cited.
+
+## Ellery Kowal LLP
+
+LAW FIRM · 26-PAGE SITE DEMO
+
+![Ellery Kowal home page: the headline Every word is evidence beside a bronze statue of Lady Justice](https://project10k.dev/images/ellery-kowal.jpg)
+
+[VIEW DEMO SITE ↗](https://project10k.dev/ellery-kowal.html)
 
 ## Ashford & Vale CPA
 
@@ -709,6 +739,27 @@ Project10k creates content, optimizes it for SEO and AIEO, and keeps it growing.
 ---
 
 Source: https://project10k.dev/refresh-old-content.html
+
+# Every word is evidence.
+
+Demo concept by Project10k. Ellery Kowal LLP is a fictional Chicago business law firm; its people, results, quotes and articles are sample content.
+
+A 26-page law firm website: home, the firm, six practice pages, seven partner profiles, results you can filter, six articles, and a contact page with a conflict-check form.
+
+## What the site shows
+
+- **Six practices**, each with the lead partner, fee model, services, recent matters and common questions
+- **Fixed fees** visitors can look up before they call
+- **Seven partners** with full profiles
+- **Results** with the situation and what the firm did
+- **Insights:** plain-English legal articles
+- **Conflict check** and first-call request forms (demo only, nothing is sent)
+
+[← Project10k Portfolio](https://project10k.dev/portfolio.html)
+
+---
+
+Source: https://project10k.dev/ellery-kowal.html
 
 [← Project10k Portfolio](https://project10k.dev/portfolio.html) Demo concept · Ashford & Vale is a fictional firm [View content pack →](https://project10k.dev/ashford-vale-content-pack.html)
 

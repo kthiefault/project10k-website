@@ -4,6 +4,14 @@ PORTFOLIO
 
 Campaigns, content and search work built for brands that want to be seen, found and cited.
 
+## Ellery Kowal LLP
+
+LAW FIRM · 26-PAGE SITE DEMO
+
+![Ellery Kowal home page: the headline Every word is evidence beside a bronze statue of Lady Justice](https://project10k.dev/images/ellery-kowal.jpg)
+
+[VIEW DEMO SITE ↗](https://project10k.dev/ellery-kowal.html)
+
 ## Ashford & Vale CPA
 
 CPA FIRM · SITE + CONTENT DEMO
