@@ -1,52 +1,40 @@
 # We Build Digital Content That Drives Growth.
 
-From startups to global brands — we design, develop, and deliver high-performing web and mobile solutions that turn ideas into impact.
+We design websites, write what goes on them, and make sure Google and AI assistants can find both.
 
-[EXPLORE PROJECTS](https://project10k.dev/portfolio.html) [CONTACT US](https://project10k.dev/contact.html)
+[EXPLORE PROJECTS](https://project10k.dev/portfolio.html)
 
-[Image: Animated reel of content types we build: short-form video, social posts, campaign tours, SEO articles, AI answers, impact reports, event recaps and newsletters]
+[CONTACT US](https://project10k.dev/contact.html)
 
 ## A Team of Builders & Innovators
 
-we combine creativity with engineering discipline to build products that users love.
+We pair design with engineering, so what looks good is also fast, easy to find and easy to update.
 
-From early-stage startups to established enterprises, we help our clients transform complex problems into simple, elegant solutions.
+The goal is simple. More of the right people find you, and they understand what you do when they arrive.
 
 ## Why Partner With Us
 
-### Custom Solutions
+### Designed, not templated
 
-Tailored software crafted to meet your unique business challenges and goals.
+Each site starts from what makes your business different.
 
-### Dedicated Support
+### Content that answers
 
-Reliable assistance and maintenance to ensure your systems run smoothly.
+We write for the questions your customers ask before they buy.
 
-### Innovative Tech
+### Found by people and AI
 
-Cutting-edge technologies to drive efficiency and competitive advantage.
+Pages are built so search engines and AI assistants can read them.
 
-### Expert Team
+### Evidence over hype
 
-Seasoned professionals committed to delivering excellence in every project.
+When we recommend something, we show you the research behind it.
 
 ## Our Services
 
-#1
-
-Create Content
-
 Strategy-led content built around your brand and made to attract, engage and convert the right audience.
 
-#2
-
-SEO & AIEO
-
 Get found on Google and cited by AI answer engines like ChatGPT, Gemini and Perplexity.
-
-#3
-
-Maintenance & Growth
 
 Ongoing publishing, performance tracking and refreshes that keep your content compounding over time.
 
@@ -54,83 +42,73 @@ Ongoing publishing, performance tracking and refreshes that keep your content co
 
 People now ask ChatGPT, Gemini and Perplexity questions they used to type into Google. AI Engine Optimization (AIEO) makes your business easy for those tools to find, understand and cite, so your name can be part of the answer.
 
-- **On Google: a list of links.** SEO helps your page rank higher, so more people click it.
-- **In an AI answer: a short reply.** AIEO helps you become one of the few names the answer mentions.
+### On Google: a list of links
+
+SEO helps your page rank higher, so more people click it.
+
+### In an AI answer: a short reply
+
+AIEO helps you become one of the few names the answer mentions.
 
 ### How we do it
 
-- **Answer real questions:** We find out what your customers ask before they buy, then publish clear, specific answers.
-- **Keep your facts straight:** Your services, hours, prices and contact details match on your site, your Google profile and everywhere else.
-- **Build pages machines can read:** Fast, well-structured pages that search engines and AI crawlers can open and understand.
-- **Check the answers:** Each month we ask the major AI assistants your customers’ questions and track whether you come up.
+- Answer real questions We find out what your customers ask before they buy, then publish clear, specific answers.
+
+- Keep your facts straight Your services, hours, prices and contact details match on your site, your Google profile and everywhere else.
+
+- Build pages machines can read Fast, well-structured pages that search engines and AI crawlers can open and understand.
+
+- Check the answers Each month we ask the major AI assistants your customers’ questions and track whether you come up.
 
 ### Common questions
 
-**Does AIEO replace SEO?** No, it builds on it. AI tools rely on the same clear, credible, easy-to-crawl pages that search engines do, so good SEO comes first.
+### Does AIEO replace SEO?
 
-**Is this the same as AEO or GEO?** Yes. Answer engine optimization (AEO) and generative engine optimization (GEO) are other names for the same goal: being part of the answer.
+No, it builds on it. AI tools rely on the same clear, credible, easy-to-crawl pages that search engines do, so good SEO comes first.
 
-**Can you guarantee AI will mention my business?** No, and nobody can. Each assistant picks its own sources, and new pages can take weeks or months to be picked up. We improve your odds and show you what changes.
+### Is this the same as AEO or GEO?
 
-[READ THE FULL GUIDE](https://project10k.dev/what-is-aieo.html) [SEE OUR SERVICES](https://project10k.dev/services.html)
+Yes. Answer engine optimization (AEO) and generative engine optimization (GEO) are other names for the same goal: being part of the answer.
+
+### Can you guarantee AI will mention my business?
+
+No, and nobody can. Each assistant picks its own sources, and new pages can take weeks or months to be picked up. We improve your odds and show you what changes.
+
+[READ THE FULL GUIDE](https://project10k.dev/what-is-aieo.html)
+
+[SEE OUR SERVICES](https://project10k.dev/services.html)
 
 ## Our Portfolio
 
-[Workflow](https://build-workflow.com)
+![Quillon Vane home page: the headline Take the long view beside a brass armillary sphere](https://project10k.dev/images/quillon-vane.jpg)
 
-WEB APP DEC 2026
+![Thrace Vail home page: the headline Let’s put this right beside a marble column with gold seams](https://project10k.dev/images/thrace-vail.jpg)
 
-[Ellery Kowal LLP](https://project10k.dev/ellery-kowal.html)
-
-LAW FIRM DEMO
-
-Finance Management System
-
-WEB APP DEC 2026
-
-Project image
+![Ellery Kowal home page: the headline Every word is evidence beside a bronze statue of Lady Justice](https://project10k.dev/images/ellery-kowal.jpg)
 
 [VIEW FULL PORTFOLIO](https://project10k.dev/portfolio.html)
 
-## Our Client Reviews
+## What does AI say about you?
 
-Logoipsum
+We’ll ask ChatGPT, Gemini and Perplexity the questions your customers ask, and send you the answers word for word. It’s free.
 
-> DigitX transformed our outdated website into a modern, responsive platform. Their attention to detail and ability to understand our vision made the entire process smooth and hassle-free.
+[GET YOUR FREE AUDIT](https://project10k.dev/aieo-audit.html)
 
-Michael Johnson Marketing Manager at GlobalTech Solutions.
+## From the blog
 
-Logoipsum
+[ALL ARTICLES](https://project10k.dev/blog.html)
 
-> DigitX transformed our outdated website into a modern, responsive platform. Their attention to detail and ability to understand our vision made the entire process smooth and hassle-free.
+![A wall of black and white gauges, each needle pointing to a different score](https://project10k.dev/images/can-you-trust-a-free-ai-audit.jpg)
 
-Michael Johnson Marketing Manager at GlobalTech Solutions.
+### Can You Trust a Free AI Audit? One Website Scored From 28 to 100
 
-Logoipsum
+![Rows of one hundred blank white cards with a few bright green ones](https://project10k.dev/images/do-you-need-llms-txt.jpg)
 
-> DigitX transformed our outdated website into a modern, responsive platform. Their attention to detail and ability to understand our vision made the entire process smooth and hassle-free.
+### Do You Need an llms.txt File? What 137,000 Websites Show
 
-Michael Johnson Marketing Manager at GlobalTech Solutions.
+![A chrome stopwatch with half its face shaded bright green, showing thirty minutes](https://project10k.dev/images/check-your-ai-visibility.jpg)
 
-Logoipsum
-
-> DigitX transformed our outdated website into a modern, responsive platform. Their attention to detail and ability to understand our vision made the entire process smooth and hassle-free.
-
-Michael Johnson Marketing Manager at GlobalTech Solutions.
-
-## Project10k Blogs
-
-![Illustration of a laptop and phone showing clean interface layouts in violet and blue light](https://project10k.dev/images/future-of-web-ux-2027.jpg)
-
-APP DESIGN JUL 2026
-
-### The Future of Web UX: Trends That Will Shape 2027
-
-![Illustration of a glowing chat bubble connected by beams of light to floating web page cards](https://project10k.dev/images/what-is-aieo.jpg)
-
-AIEO DEC 2026
-
-### What Is AIEO? How to Get Your Brand Cited by AI
+### Check Your Own AI Visibility in 30 Minutes
 
 ---
 

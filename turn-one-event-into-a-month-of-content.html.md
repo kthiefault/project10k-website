@@ -1,14 +1,20 @@
 [← All articles](https://project10k.dev/blog.html)
 
-CONTENT DEC 2026 6 min read
+CONTENT · 3 min read
 
 # How to Turn One Event Into a Month of Content
 
-An event — a launch, a tour stop, a tasting night, an open house — is the richest source of content most businesses have. With a little planning, one day can fill a month of posts, videos, articles and emails.
-
 By the Project10k team · December 8, 2026
 
-![Illustration of a phone filming a lively event under string lights in pink and orange](https://project10k.dev/images/turn-one-event-into-a-month-of-content.jpg)
+![One large green block beside dozens of small white, black and green blocks](https://project10k.dev/images/turn-one-event-into-a-month-of-content.jpg)
+
+## The short version
+
+- Plan the shot list before the day.
+- Spread the material over four weeks.
+- Send everything back to one page you own.
+
+An event — a launch, a tour stop, a tasting night, an open house — is the richest source of content most businesses have. With a little planning, one day can fill a month of posts, videos, articles and emails.
 
 ## Plan before the day
 
@@ -44,7 +50,7 @@ Your recap page is what keeps working after the social posts fade. Include the e
 
 A restaurant hosting a harvest dinner gets a recap reel, a chef interview, a dish-by-dish carousel, a “what we cooked” article and a newsletter announcing the next dinner. A condo developer hosting an open house gets a walkthrough reel, buyer Q&A clips, an amenities carousel and an article answering the questions visitors asked most.
 
-## Frequently asked questions
+## Common questions
 
 ### How soon after an event should I post?
 
@@ -57,12 +63,6 @@ Not always. A recent phone, steady hands, good light and a clear shot list are e
 ### How do I measure whether event content worked?
 
 Track reach and saves on social, visits to the recap page, newsletter clicks and, most importantly, sign-ups or bookings for the next event.
-
-Want content that ranks and gets cited?
-
-Project10k creates content, optimizes it for SEO and AIEO, and keeps it growing.
-
-[START A PROJECT](https://project10k.dev/contact.html) [SEE OUR SERVICES](https://project10k.dev/services.html)
 
 ---
 

@@ -14,24 +14,34 @@ Every page on https://project10k.dev has a plain markdown copy at the same addre
 
 - [Home](https://project10k.dev/index.html.md): Project10k builds digital content that drives growth: video, social and articles, optimized for SEO and AIEO so you get found on Google and cited by AI.
 - [Services](https://project10k.dev/services.html.md): Three services that work together: Create Content, SEO & AIEO (AI Engine Optimization), and Maintenance & Growth. See what is included in each.
-- [Portfolio](https://project10k.dev/portfolio.html.md): Websites and content packs by Project10k for Workflow, a business law firm, an advanced CPA firm and a wood-fired restaurant.
+- [Portfolio](https://project10k.dev/portfolio.html.md): Websites by Project10k for Workflow, a financial advisory firm, an injury law firm and a business law firm.
 - [About](https://project10k.dev/about.html.md): Project10k is a content studio. We create stories, videos and articles, then make sure search engines and AI assistants send people your way.
 - [Blog](https://project10k.dev/blog.html.md): Articles on content strategy, SEO, AIEO and AI search from the Project10k team.
+- [Free tools](https://project10k.dev/tools.html.md): Bot checker, question builder, AI visibility scorecard and facts sheet. No email needed.
+- [Free AIEO audit](https://project10k.dev/aieo-audit.html.md): We ask AI assistants the questions your customers ask and send you the answers word for word.
 - [Contact](https://project10k.dev/contact.html.md): Tell Project10k about your project: content creation, SEO and AIEO, or ongoing growth. We reply with next steps.
 
 ## Articles
 
-- [The Future of Web UX: Trends That Will Shape 2027](https://project10k.dev/future-of-web-ux-2027.html.md): Answer-first pages, design for AI agents, purposeful motion and speed as a design decision: the web UX trends that will shape 2027.
+- [Can You Trust a Free AI Audit? One Website Scored From 28 to 100](https://project10k.dev/can-you-trust-a-free-ai-audit.html.md): A marketer ran one website through 18 free AI visibility tools and got scores from 28 to 100. What the scores measure, and how to judge an audit before you act on it.
+- [Do You Need an llms.txt File? What 137,000 Websites Show](https://project10k.dev/do-you-need-llms-txt.html.md): Ahrefs checked 137,000 domains and found 97% of llms.txt files got no requests in a month. What the file does, what Google says, and what to do with the time instead.
+- [What Gets a Business Cited by AI? The Evidence, Sorted](https://project10k.dev/what-gets-you-cited-by-ai.html.md): What large studies say about AI citations: brand mentions, freshness, page types and schema. What helps, what doesn’t, and what to do first.
+- [AI Search Tools Worth Using in 2027: Start Free, Then Pay](https://project10k.dev/best-ai-search-tools.html.md): The free tools that show how AI search treats your business, four paid trackers with December 2026 prices, and what to skip.
+- [Check Your Own AI Visibility in 30 Minutes](https://project10k.dev/check-your-ai-visibility.html.md): A step-by-step check you can do yourself: ten real questions, three AI assistants and a simple scorecard to see whether AI recommends your business.
+- [Which AI Bots Should You Let In? A Plain robots.txt Guide](https://project10k.dev/which-ai-bots-to-allow.html.md): GPTBot trains models. OAI-SearchBot decides whether ChatGPT search can show you. How to tell the AI crawlers apart, and a robots.txt file you can copy.
 - [What Is AIEO? How to Get Your Brand Cited by AI](https://project10k.dev/what-is-aieo.html.md): AIEO (AI Engine Optimization) makes your content easy for ChatGPT, Gemini, Perplexity and Google AI Overviews to find, trust and cite. Here is how it works.
 - [SEO vs. AIEO: Where to Invest Your Content Budget in 2027](https://project10k.dev/seo-vs-aieo-2027.html.md): Should you invest in SEO or AIEO in 2027? A practical framework for splitting your content budget based on how your customers search.
 - [How to Turn One Event Into a Month of Content](https://project10k.dev/turn-one-event-into-a-month-of-content.html.md): A step-by-step plan to turn a single event — a launch, open house, tour stop or tasting night — into a month of social posts, video, articles and email.
 - [Why Refreshing Old Content Beats Starting From Scratch](https://project10k.dev/refresh-old-content.html.md): Refreshing existing pages is often faster and more effective than publishing new ones. How to find the right pages and what a real content refresh includes.
+- [The Future of Web UX: Trends That Will Shape 2027](https://project10k.dev/future-of-web-ux-2027.html.md): Answer-first pages, design for AI agents, purposeful motion and speed as a design decision: the web UX trends that will shape 2027.
 
 ## Optional
 
-Portfolio demos for fictional brands (Ellery Kowal LLP, Ashford & Vale CPA, Salt & Ember), made to show Project10k’s work.
+Portfolio demos for fictional brands (Quillon Vane, Thrace Vail, Ellery Kowal LLP, Ashford & Vale CPA, Salt & Ember), made to show Project10k’s work.
 
 - [Workflow content pack](https://project10k.dev/workflow-content-pack.html.md): Content pack by Project10k for Workflow, a business operating system design firm in Coeur d'Alene, Idaho: social posts, a reel storyboard, a founder post, an SEO article plan, AIEO answers, an interactive profit-leak tool and an email.
+- [Quillon Vane demo site](https://project10k.dev/quillon-vane.html.md): Demo website by Project10k for a fictional financial advisory firm: six services, a retirement planner, a fee calculator, planning examples and articles.
+- [Thrace Vail demo site](https://project10k.dev/thrace-vail.html.md): Demo website by Project10k for a fictional injury law firm: a scroll-driven 3D opening, six case types, a settlement calculator, a 72-hour checklist and guides.
 - [Ellery Kowal LLP demo site](https://project10k.dev/ellery-kowal.html.md): Demo website by Project10k for a fictional Chicago business law firm: six practices, partner profiles, fixed fees, results, articles and a conflict-check form.
 - [Ashford & Vale CPA demo site](https://project10k.dev/ashford-vale.html.md): Demo website by Project10k for a fictional advanced CPA firm: tax planning, outsourced CFO, entity structuring and a consultation form.
 - [Ashford & Vale CPA content pack](https://project10k.dev/ashford-vale-content-pack.html.md): Example content pack for a CPA firm: tax-tip social posts, a reel storyboard, an SEO article plan, AIEO answers and a year-end newsletter.

@@ -1,14 +1,20 @@
 [← All articles](https://project10k.dev/blog.html)
 
-APP DESIGN JUL 2026 7 min read
+DESIGN · 3 min read
 
 # The Future of Web UX: Trends That Will Shape 2027
 
-The websites that win in 2027 will be the ones that answer questions fastest — for people, and for the AI tools reading on their behalf. Here are the shifts we are designing for.
-
 By the Project10k team · July 15, 2026
 
-![Illustration of a laptop and phone showing clean interface layouts in violet and blue light](https://project10k.dev/images/future-of-web-ux-2027.jpg)
+![A dark laptop-sized screen and two phone-sized screens on a bright green background](https://project10k.dev/images/future-of-web-ux-2027.jpg)
+
+## The short version
+
+- Design for people and for the AI tools that read for them.
+- Answer the main question on the first screen.
+- Speed and accessibility are design decisions.
+
+The websites that win in 2027 will be the ones that answer questions fastest — for people, and for the AI tools reading on their behalf. Here are the shifts we are designing for.
 
 ## Designing for two audiences: people and AI agents
 
@@ -49,7 +55,7 @@ Good contrast, keyboard support, labelled form fields and meaningful alt text ar
 - Keep motion purposeful and honor reduced-motion settings.
 - Show a published or updated date on content, and keep it current.
 
-## Frequently asked questions
+## Common questions
 
 ### What is the biggest web UX trend for 2027?
 
@@ -62,12 +68,6 @@ Yes. Fast, well-structured, accessible pages are easier for search engines to cr
 ### How often should a business redesign its website?
 
 Most businesses do well with a full redesign every three to four years and small, continuous improvements in between, guided by what visitors actually do on the site.
-
-Want content that ranks and gets cited?
-
-Project10k creates content, optimizes it for SEO and AIEO, and keeps it growing.
-
-[START A PROJECT](https://project10k.dev/contact.html) [SEE OUR SERVICES](https://project10k.dev/services.html)
 
 ---
 

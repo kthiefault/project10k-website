@@ -1,50 +1,11 @@
-PORTFOLIO
+# Portfolio
 
-# Work That Drives Growth.
+Websites by Project10k for Workflow, a financial advisory firm, an injury law firm and a business law firm.
 
-Campaigns, content and search work built for brands that want to be seen, found and cited.
-
-## Ellery Kowal LLP
-
-LAW FIRM · 26-PAGE SITE DEMO
-
-![Ellery Kowal home page: the headline Every word is evidence beside a bronze statue of Lady Justice](https://project10k.dev/images/ellery-kowal.jpg)
-
-[VIEW DEMO SITE ↗](https://project10k.dev/ellery-kowal.html)
-
-## Ashford & Vale CPA
-
-CPA FIRM · SITE + CONTENT DEMO
-
-Ashford & Vale CPA Advanced tax strategy for complex lives. Book a consultation
-
-[VIEW DEMO SITE ↗](https://project10k.dev/ashford-vale.html) [CONTENT PACK ↗](https://project10k.dev/ashford-vale-content-pack.html)
-
-## Salt & Ember
-
-RESTAURANT · SITE + CONTENT DEMO
-
-Salt & Ember Cooked over open fire.
-
-[VIEW DEMO SITE ↗](https://project10k.dev/salt-and-ember.html) [CONTENT PACK ↗](https://project10k.dev/salt-and-ember-content-pack.html)
-
-## Workflow
-
-WEB APP · CONTENT DEC 2026
-
-[VISIT SITE ↗](https://build-workflow.com) [CONTENT PACK ↗](https://project10k.dev/workflow-content-pack.html)
-
-## Finance Management System
-
-WEB APP MAY 2026
-
-Project image
-
-## Finance Management System
-
-WEB APP DEC 2026
-
-Project image
+- **Workflow** (client): [build-workflow.com](https://build-workflow.com) and a [content pack](https://project10k.dev/workflow-content-pack.html)
+- **Quillon Vane** (demo for a fictional firm): [Financial advisory](https://project10k.dev/quillon-vane.html)
+- **Thrace Vail** (demo for a fictional firm): [Injury law firm](https://project10k.dev/thrace-vail.html)
+- **Ellery Kowal LLP** (demo for a fictional firm): [Business law firm](https://project10k.dev/ellery-kowal.html)
 
 ---
 

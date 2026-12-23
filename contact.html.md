@@ -1,20 +1,10 @@
-CONTACT
-
 # Let’s Build Your Next Big Idea.
 
-Tell us what you are working on. We will reply within [X] business days with next steps.
+Tell us what you are working on. We will reply with next steps.
 
-EMAIL
+Want to know what AI says about you first? Get a free audit .
 
-[[hello@yourdomain.com]](mailto:hello@example.com)
-
-PHONE
-
-[(000) 000-0000]
-
-LOCATION
-
-[City, State]
+## Thanks — we’ll be in touch.
 
 ---
 
