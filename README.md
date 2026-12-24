@@ -32,6 +32,7 @@ The site is served by the Cloudflare Worker `project10k` (static assets only, co
 | `refresh-old-content.html` | Article: Why Refreshing Old Content Beats Starting From Scratch |
 | `future-of-web-ux-2027.html` | Article: The Future of Web UX: Trends That Will Shape 2027 |
 | `workflow-content-pack.html` | Content pack: Workflow (client, build-workflow.com) |
+| `thomas-george.html` (assets in `thomas-george/`) | Concept: The Thomas George (real building; labelled as a concept, `noindex`, not in the sitemap) |
 | `quillon-vane.html` (assets in `quillon-vane/`) | Demo: Quillon Vane (financial advisory) |
 | `thrace-vail.html` (assets in `thrace-vail/`) | Demo: Thrace Vail (injury law firm) |
 | `ellery-kowal.html` (assets in `ellery-kowal/`) | Demo: Ellery Kowal LLP (law firm) |
