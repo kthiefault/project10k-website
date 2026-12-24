@@ -80,7 +80,7 @@ No, and nobody can. Each assistant picks its own sources, and new pages can take
 
 ## Our Portfolio
 
-![Quillon Vane home page: the headline Take the long view beside a brass armillary sphere](https://project10k.dev/images/quillon-vane.jpg)
+![Quillon Vane home page: the headline Take the long view beside a steel and navy armillary sphere](https://project10k.dev/images/quillon-vane.jpg)
 
 ![Thrace Vail home page: the headline Let’s put this right beside a marble column with gold seams](https://project10k.dev/images/thrace-vail.jpg)
 

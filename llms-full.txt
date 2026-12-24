@@ -634,7 +634,7 @@ No, and nobody can. Each assistant picks its own sources, and new pages can take
 
 ## Our Portfolio
 
-![Quillon Vane home page: the headline Take the long view beside a brass armillary sphere](https://project10k.dev/images/quillon-vane.jpg)
+![Quillon Vane home page: the headline Take the long view beside a steel and navy armillary sphere](https://project10k.dev/images/quillon-vane.jpg)
 
 ![Thrace Vail home page: the headline Let’s put this right beside a marble column with gold seams](https://project10k.dev/images/thrace-vail.jpg)
 
@@ -1700,7 +1700,7 @@ Source: https://project10k.dev/future-of-web-ux-2027.html
 
 # Quillon Vane (demo website)
 
-Demo website by Project10k for a fictional financial advisory firm: six services, a retirement planner, a fee calculator, planning examples and articles.
+Demo website by Project10k for a fictional financial advisory firm: a real-time 3D instrument, six services, a retirement planner, a fee calculator, planning examples and articles.
 
 Quillon Vane is a fictional firm, made to show Project10k’s work.
 
@@ -1710,7 +1710,7 @@ Source: https://project10k.dev/quillon-vane.html
 
 # Thrace Vail (demo website)
 
-Demo website by Project10k for a fictional injury law firm: a scroll-driven 3D opening, six case types, a settlement calculator, a 72-hour checklist and guides.
+Demo website by Project10k for a fictional injury law firm: a real-time 3D marble column you can pull back together, six case types, a settlement calculator, a 72-hour checklist and guides.
 
 Thrace Vail is a fictional firm, made to show Project10k’s work.
 

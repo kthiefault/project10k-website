@@ -63,3 +63,7 @@ python3 -m http.server 8000
 ```
 
 Then open http://localhost:8000.
+
+## The two 3D demo sites
+
+`quillon-vane/` and `thrace-vail/` have no build step. Text lives in `data.js`, pages and routing in `pages.js`, and the 3D in `js/`: `engine.js` (renderer and glow), `director.js` (ties the 3D to `data-pose` boxes in the page) and `scene.js` (the models). three.js 0.180 is in the same folder. The 3D loads after the text. Visitors with reduced motion, no WebGL or a very slow machine see still images instead (`img/still-*.webp`).
