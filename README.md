@@ -32,7 +32,7 @@ The site is served by the Cloudflare Worker `project10k` (static assets only, co
 | `refresh-old-content.html` | Article: Why Refreshing Old Content Beats Starting From Scratch |
 | `future-of-web-ux-2027.html` | Article: The Future of Web UX: Trends That Will Shape 2027 |
 | `workflow-content-pack.html` | Content pack: Workflow (client, build-workflow.com) |
-| `thomas-george.html` (assets in `thomas-george/`) | Concept: The Thomas George (real building; labelled as a concept, `noindex`, not in the sitemap; the `LIST` line in the script sets which homes show) |
+| `orrin-quay.html` (assets in `orrin-quay/`) | Concept: Orrin Quay (demo name; labelled as a concept, `noindex`, not in the sitemap; the `LIST` line in the script sets which homes show) |
 | `quillon-vane.html` (assets in `quillon-vane/`) | Demo: Quillon Vane (financial advisory) |
 | `thrace-vail.html` (assets in `thrace-vail/`) | Demo: Thrace Vail (injury law firm) |
 | `ellery-kowal.html` (assets in `ellery-kowal/`) | Demo: Ellery Kowal LLP (law firm) |
@@ -54,7 +54,7 @@ The site is served by the Cloudflare Worker `project10k` (static assets only, co
 - **Forms:** the contact form posts to `/api/lead` (in `src/worker.js`), which emails each message to leads@project10k.dev through Cloudflare Email Routing (`LEAD_EMAIL` binding; the inbox is the `LEAD_INBOX` dashboard variable). The demo-page forms only show a thank-you message.
 - **Placeholders** in square brackets (team names, prices, contact details, city names) and grey picture boxes need real content and images.
 - After launch, submit `https://project10k.dev/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
-- The demo brands (Quillon Vane, Thrace Vail, Ellery Kowal, Ashford & Vale, Salt & Ember) are fictional and are labelled as such on every demo page.
+- The demo brands (Orrin Quay, Quillon Vane, Thrace Vail, Ellery Kowal, Ashford & Vale, Salt & Ember) are fictional and are labelled as such on every demo page.
 
 ## Preview locally
 
